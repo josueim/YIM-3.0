@@ -409,7 +409,7 @@
             Trabajamos con equipo especializado y refrigerado.
           </p>
 
-          <p class="hero-sub text-gray-500 text-base mb-8 max-w-sm font-light leading-relaxed">
+          <p class="hero-sub text-black-500 text-base mb-8 max-w-sm font-light leading-relaxed">
             Distribuidores de medicamento y material de curación a nivel nacional. Damos servicio al sector privado y al
             gobierno con los más altos estándares de calidad y confiabilidad.
           </p>
@@ -1164,27 +1164,27 @@
     <!-- ============================
          NOSOTROS SECTION
     ============================= -->
-    <section class="py-24 bg-white">
+    <section class="py-24 bg-[#1a2e24]">
       <div class="max-w-7xl mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
 
           <!-- Text -->
           <div>
-            <p class="text-gray-400 text-sm font-medium tracking-wider uppercase mb-4">
+            <p class="text-[#33cc99] text-sm font-medium tracking-wider uppercase mb-4">
               Yim 【 Nosotros 】
             </p>
-            <h2 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-6">
+            <h2 class="text-4xl md:text-5xl font-black text-white leading-tight mb-6">
               Empresa mexicana con experiencia farmacéutica.
             </h2>
-            <p class="text-gray-500 text-lg font-light leading-relaxed mb-8">
+            <p class="text-gray-400 text-lg font-light leading-relaxed mb-8">
               Somos una empresa de capital totalmente mexicano, con solidez moral y financiera, formada por personal con
               amplia experiencia en la Industria farmacéutica.
             </p>
             <a href="nosotros.html"
-              class="border-2 border-gray-900 text-gray-900 px-6 py-3 rounded-full font-bold inline-flex items-center gap-3 hover:bg-gray-900 hover:text-white transition-all group">
+              class="border-2 border-white/40 text-white px-6 py-3 rounded-full font-bold inline-flex items-center gap-3 hover:bg-white hover:text-gray-900 transition-all group">
               Conócenos hoy
               <span
-                class="bg-[#1a2e24] group-hover:bg-[#33cc99] rounded-full w-8 h-8 flex items-center justify-center transition-colors">
+                class="bg-[#33cc99] group-hover:bg-[#1a2e24] rounded-full w-8 h-8 flex items-center justify-center transition-colors">
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
                   <path d="M12 8L6 12L6 4L12 8Z" fill="white" />
                 </svg>
@@ -1195,7 +1195,7 @@
           <!-- Visual -->
           <div class="flex justify-center">
             <div class="relative">
-              <div class="absolute -inset-4 bg-[#d4f0e8] rounded-3xl opacity-50"></div>
+              <div class="absolute -inset-4 rounded-3xl opacity-30" style="background:rgba(51,204,153,0.25);"></div>
               <img src="Media/Welcome.png" alt="Yim Distribuciones"
                 class="relative z-10 w-full max-w-sm rounded-3xl shadow-lg">
             </div>
@@ -1208,39 +1208,54 @@
     <!-- ============================
          TWO BANNER CTA SECTION
     ============================= -->
-    <section class="py-12 bg-[#f0f7f4]">
+    <section class="py-12 bg-white">
       <div class="max-w-7xl mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-          <!-- Banner 1 — Licitaciones -->
-          <div class="rounded-3xl overflow-hidden relative h-80 bg-[#1a2e24] flex flex-col justify-end p-8 group">
+          <!-- Banner 1 — Licitaciones (photo card) -->
+          <div class="rounded-3xl overflow-hidden relative group" style="height:520px;">
+            <!-- Photo background -->
             <img src="Media/Sign.png" alt=""
-              class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-60 transition-opacity">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#0f1f18] via-[#0f1f18]/40 to-transparent"></div>
-            <div class="relative z-10">
-              <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-2">Yim 【 Licitaciones 】</p>
-              <h3 class="text-white text-2xl font-black leading-snug mb-5">
+              onerror="this.src='https://placehold.co/760x520/1a2e24/33cc99?text=Licitaciones'"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <!-- Gradient overlay -->
+            <div class="absolute inset-0"
+              style="background: linear-gradient(to top, rgba(10,25,18,0.92) 0%, rgba(10,25,18,0.45) 45%, rgba(10,25,18,0.15) 100%);">
+            </div>
+            <!-- Centered text -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-10 z-10">
+              <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-3">Yim 【 Licitaciones 】</p>
+              <h3 class="text-white text-2xl font-black leading-snug mb-6 max-w-xs">
                 Adjudicaciones directas y licitaciones a tu medida.
               </h3>
               <a href="servicios.html"
-                class="border border-white/60 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-white hover:text-gray-900 transition-colors inline-block">
+                class="bg-white text-gray-900 px-7 py-2.5 rounded-full text-sm font-bold hover:bg-gray-100 transition-colors">
                 Ver servicios
               </a>
             </div>
           </div>
 
-          <!-- Banner 2 — CTA Green -->
-          <div class="rounded-3xl overflow-hidden relative h-80 flex flex-col justify-center p-8 group"
-            style="background-color: #33cc99;">
-            <div class="absolute inset-0 opacity-10"
-              style="background: radial-gradient(ellipse at 80% 20%, #fff 0%, transparent 60%);"></div>
-            <div class="relative z-10">
-              <h3 class="text-white text-3xl font-black leading-snug mb-3">
+          <!-- Banner 2 — CTA (photo card) -->
+          <div class="rounded-3xl overflow-hidden relative group" style="height:520px;">
+            <!-- Photo background -->
+            <img src="Media/Logistic.png"
+              onerror="this.src='https://placehold.co/760x520/1a2e24/33cc99?text=Contáctanos'"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <!-- Gradient overlay -->
+            <div class="absolute inset-0"
+              style="background: linear-gradient(to top, rgba(10,25,18,0.92) 0%, rgba(10,25,18,0.5) 50%, rgba(10,25,18,0.2) 100%);">
+            </div>
+            <!-- Centered text -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-10 z-10">
+              <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-3">Yim 【 Contacto 】</p>
+              <h3 class="text-white text-2xl font-black leading-snug mb-3 max-w-xs">
                 ¿Listo para mejorar tu cadena de distribución?
               </h3>
-              <p class="text-white/80 mb-7 font-light">Estamos disponibles para atenderte en todo momento.</p>
+              <p class="text-white/60 text-sm font-light mb-8 max-w-xs leading-relaxed">
+                Estamos disponibles para atenderte en todo momento.
+              </p>
               <a href="contactanos.html"
-                class="bg-white text-[#1a2e24] px-7 py-3 rounded-full font-black hover:bg-gray-100 transition-colors inline-block">
+                class="bg-white text-gray-900 px-8 py-2.5 rounded-full text-sm font-bold hover:bg-gray-100 transition-colors">
                 Contáctanos Ahora
               </a>
             </div>
@@ -1274,7 +1289,7 @@
         <!-- Bottom bar: copyright + horizontal social icons -->
         <div class="border-t border-gray-800 pt-5 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p class="text-xs text-gray-600 order-2 sm:order-1">
-            Copyright © YIM DISTRIBUCIONES S.A DE C.V 2024 | Powered by
+            Copyright © YIM DISTRIBUCIONES S.A DE C.V 2026 | Powered by
           </p>
 
           <!-- Horizontal social icons -->
