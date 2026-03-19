@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios — Yim Distribuciones</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#33cc99',
+            'primary-dark': '#29a67d',
+            'dark-bg': '#1a2e24',
+            'darker-bg': '#0f1f18',
+          },
+          fontFamily: { sans: ['Lato', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      font-family: 'Lato', sans-serif;
+    }
+
+    .nav-link {
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #33cc99;
+    }
+
+    .nav-active {
+      color: #33cc99;
+      font-weight: 700;
+    }
+
+    #mobile-menu {
+      display: none;
+    }
+
+    #mobile-menu.open {
+      display: block;
+    }
+
+    /* Three-segment navbar */
+    #nav-bar {
+      transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    #nav-seg-logo,
+    #nav-seg-links,
+    #nav-seg-cta {
+      transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        border-radius 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        padding 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #main-header.scrolled #nav-bar {
+      background: transparent !important;
+      border-bottom-color: transparent !important;
+      box-shadow: none !important;
+    }
+
+    #main-header.scrolled #nav-seg-logo {
+      background: white;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 10px 20px !important;
+    }
+
+    #main-header.scrolled #nav-seg-links {
+      background: white;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 10px 28px !important;
+    }
+
+    #main-header.scrolled #nav-seg-cta {
+      padding: 6px 0 !important;
+    }
+
+    /* Sticky service nav */
+    .service-nav-link {
+      transition: color 0.2s, border-color 0.2s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+    }
+
+    .service-nav-link:hover {
+      color: #33cc99;
+      border-color: #33cc99;
+    }
+
+    .service-nav-link.active {
+      color: #33cc99;
+      border-color: #33cc99;
+      font-weight: 700;
+    }
+
+    /* Section reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Image hover zoom */
+    .img-zoom {
+      overflow: hidden;
+    }
+
+    .img-zoom img {
+      transition: transform 0.6s ease;
+    }
+
+    .img-zoom:hover img {
+      transform: scale(1.04);
+    }
+
+    /* Brand pill tags */
+    .brand-pill {
+      background: #f5fdf9;
+      border: 1px solid #c6e8da;
+      color: #1a2e24;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+
+    .brand-pill-dark {
+      background: rgba(51, 204, 153, 0.08);
+      border: 1px solid rgba(51, 204, 153, 0.28);
+      color: #a8d9c5;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+  <!-- ============================
+       NAVIGATION
+  ============================= -->
+  <header id="main-header" class="sticky top-0 z-50">
+    <div id="nav-bar" class="bg-white border-b border-gray-100 shadow-sm">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
+
+        <div id="nav-seg-logo" class="flex items-center py-4">
+          <a href="index.html" class="flex items-center">
+            <img src="Media/Logo.png" alt="Yim Distribuciones" class="h-6 w-auto object-contain">
+          </a>
+        </div>
+
+        <div id="nav-seg-links" class="hidden md:flex items-center py-4">
+          <nav class="flex items-center gap-8">
+            <a href="index.html" class="text-gray-700 nav-link font-semibold text-sm">Inicio</a>
+            <a href="servicios.html" class="text-gray-700 nav-link nav-active font-semibold text-sm">Servicios</a>
+            <a href="productos.html" class="text-gray-700 nav-link font-semibold text-sm">Productos</a>
+            <a href="nosotros.html" class="text-gray-700 nav-link font-semibold text-sm">Nosotros</a>
+          </nav>
+        </div>
+
+        <div id="nav-seg-cta" class="flex items-center gap-3 py-4">
+          <a href="contactanos.html"
+            class="bg-[#33cc99] text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-[#29a67d] transition-colors">Contáctanos</a>
+          <button id="hamburger-btn" class="md:hidden text-gray-700"
+            onclick="document.getElementById('mobile-menu').classList.toggle('open')">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 px-6 py-4">
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Inicio</a>
+        <a href="servicios.html" class="text-[#33cc99] font-bold text-sm">Servicios</a>
+        <a href="productos.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Productos</a>
+        <a href="nosotros.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Nosotros</a>
+        <a href="contactanos.html" class="text-[#33cc99] font-bold text-sm">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================
+         PAGE HERO
+    ============================= -->
+    <section class="bg-[#1a2e24] py-20 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-3xl">
+          <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-4">Yim Distribuciones</p>
+          <h1 class="font-black leading-[1.05] text-white mb-6" style="font-size: clamp(3rem, 6vw, 5rem);">
+            Nuestros<br>Servicios.
+          </h1>
+          <p class="text-gray-400 text-lg font-light leading-relaxed max-w-xl">
+            Soluciones integrales de distribución farmacéutica, gestión regulatoria, licitaciones y logística para el
+            sector salud en todo México.
+          </p>
+        </div>
+
+        <!-- Service index pills -->
+        <div class="flex flex-wrap gap-3 mt-12">
+          <a href="#regulatorios"
+            class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 hover:border-[#33cc99] hover:text-[#33cc99] transition-colors">
+            <span class="text-[#33cc99] font-black text-xs">01</span> Asuntos Regulatorios
+          </a>
+          <a href="#medicamento"
+            class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 hover:border-[#33cc99] hover:text-[#33cc99] transition-colors">
+            <span class="text-[#33cc99] font-black text-xs">02</span> Medicamento y Material
+          </a>
+          <a href="#licitaciones"
+            class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 hover:border-[#33cc99] hover:text-[#33cc99] transition-colors">
+            <span class="text-[#33cc99] font-black text-xs">03</span> Licitaciones
+          </a>
+          <a href="#logistica"
+            class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 hover:border-[#33cc99] hover:text-[#33cc99] transition-colors">
+            <span class="text-[#33cc99] font-black text-xs">04</span> Logística y Almacenaje
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         01 — ASUNTOS REGULATORIOS
+    ============================= -->
+    <section id="regulatorios" class="py-24 border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section header -->
+        <div class="mb-12 reveal">
+          <div class="flex flex-col md:flex-row md:items-baseline gap-2 md:gap-6">
+            <span class="text-[#33cc99] font-black text-5xl leading-none flex-shrink-0">01</span>
+            <div class="hidden md:block flex-1 border-t border-gray-200 mx-4 self-center"></div>
+            <h2 class="text-2xl md:text-3xl font-black text-gray-900 md:text-right">Asuntos Regulatorios y Gestión de la
+              Calidad</h2>
+          </div>
+        </div>
+
+        <!-- Full-width image -->
+        <div class="img-zoom rounded-3xl overflow-hidden mb-16 reveal" style="height: 480px;">
+          <img src="Media/Regulatorios.png"
+            onerror="this.src='https://placehold.co/1400x480/e8f5ef/1a2e24?text=Regulatorios'"
+            alt="Asuntos Regulatorios" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Two-column intro -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16 reveal">
+          <div>
+            <h3 class="text-xl font-black text-gray-900 mb-4">Especialistas en cumplimiento normativo</h3>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Brindamos apoyo y asesorías en asuntos regulatorios y gestión de sistemas de calidad. Especialistas en
+              cumplimiento de la normatividad nacional e internacional en materia de medicamentos, dispositivos médicos,
+              suplementos alimenticios, cosméticos y remedios herbolarios.
+            </p>
+          </div>
+          <div>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Nuestro equipo tiene experiencia en Asuntos Regulatorios, Sistemas de Calidad, Importación y exportación,
+              Farmacovigilancia, Marcas, patentes, Tecnovigilancia y asuntos legales. Contamos con registro como agente
+              capacitador externo ante la STPS con número <span
+                class="font-semibold text-gray-700">DIS-100823-IB7-0013</span>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Services list grid -->
+        <div class="reveal">
+          <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-6">Servicios incluidos</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+            <!-- List items -->
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Revisión, implementación y adecuación a Sistemas de
+                Gestión de Calidad (SGC).</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Revisión y armado de dossier para Registro Sanitario de
+                medicamentos.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Armado de dossier para Registro Sanitario de Dispositivos
+                Médicos de Bajo Riesgo.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Registro Sanitario para Clase I, II y III ante la
+                COFEPRIS.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Capacitación regulatoria y normativa así como asesoría a
+                la industria Farmacéutica.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Armado de Expediente Maestro de Sitio de Fabricación
+                (EMSF).</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Plan maestro de validación, protocolos de calificación y
+                adecuación a Manual de Calidad.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Predictamen por Tercero Autorizado para Registros
+                Sanitarios de Medicamentos y Dispositivos Médicos.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Alta de la Unidad de Farmacovigilancia y Tecnovigilancia.
+              </p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Informe de fármaco y tecnovigilancia, reportes periódicos
+                de seguridad.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Alta y modificación a avisos de funcionamiento para
+                establecimientos de insumos para la salud.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Permisos de Importación.</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Obtención de Licencias Sanitarias y Certificados de
+                Buenas Prácticas de Fabricación (CBPF).</p>
+            </div>
+            <div class="border-t border-gray-100 py-4 flex gap-4">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Asesoría en respuestas a Actas de Verificación derivadas
+                de visitas de la COFEPRIS.</p>
+            </div>
+            <div class="border-t border-gray-100 border-b py-4 flex gap-4 md:col-span-2">
+              <span class="text-[#33cc99] mt-0.5 flex-shrink-0">→</span>
+              <p class="text-gray-700 text-sm leading-relaxed">Traducciones simples y legales.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact CTA -->
+        <div class="mt-12 reveal">
+          <a href="contactanos.html"
+            class="inline-flex items-center gap-2 bg-[#1a2e24] text-white px-7 py-3.5 rounded-full font-bold text-sm hover:bg-[#33cc99] transition-colors">
+            Solicita una asesoría →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         02 — MEDICAMENTO Y MATERIAL
+    ============================= -->
+    <section id="medicamento" class="py-24 bg-[#1a2e24] border-b border-white/5">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section header -->
+        <div class="mb-12 reveal">
+          <div class="flex flex-col md:flex-row md:items-baseline gap-2 md:gap-6">
+            <span class="text-[#33cc99] font-black text-5xl leading-none flex-shrink-0">02</span>
+            <div class="hidden md:block flex-1 border-t border-white/20 mx-4 self-center"></div>
+            <h2 class="text-2xl md:text-3xl font-black text-white md:text-right">Medicamento y Material de Curación</h2>
+          </div>
+        </div>
+
+        <!-- Two images side by side -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-16">
+          <div class="img-zoom rounded-3xl overflow-hidden reveal" style="height: 400px;">
+            <img src="Media/Material.png"
+              onerror="this.src='https://placehold.co/700x400/e8f5ef/1a2e24?text=Medicamento'" alt="Medicamento"
+              class="w-full h-full object-cover">
+          </div>
+          <div class="img-zoom rounded-3xl overflow-hidden reveal" style="height: 400px; transition-delay: 0.1s;">
+            <img src="Media/Viacapbg.webp" alt="Material de Curación" class="w-full h-full object-cover">
+          </div>
+        </div>
+
+        <!-- Intro text -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16 reveal">
+          <div>
+            <h3 class="text-xl font-black text-white mb-4">Cobertura nacional en el Sector Salud</h3>
+            <p class="text-gray-400 font-light leading-relaxed">
+              Comercializamos medicamento y Material de Curación al Sector Salud en todo el Territorio Nacional.
+              Contamos con apoyo de los fabricantes más reconocidos en la Industria Farmacéutica para garantizar
+              disponibilidad y calidad en cada entrega.
+            </p>
+          </div>
+          <div class="flex items-center">
+            <div class="bg-[#0f1f18] rounded-2xl p-6 border border-white/10 w-full">
+              <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-3">Alcance</p>
+              <div class="flex gap-8">
+                <div>
+                  <p class="text-4xl font-black text-white">32</p>
+                  <p class="text-gray-500 text-sm font-light">estados</p>
+                </div>
+                <div>
+                  <p class="text-4xl font-black text-white">50+</p>
+                  <p class="text-gray-500 text-sm font-light">laboratorios</p>
+                </div>
+                <div>
+                  <p class="text-4xl font-black text-[#33cc99]">24/7</p>
+                  <p class="text-gray-500 text-sm font-light">operación</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brands grid -->
+        <div class="reveal">
+          <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-6">Fabricantes aliados</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="brand-pill-dark">PiSA</span>
+            <span class="brand-pill-dark">Accord Farma</span>
+            <span class="brand-pill-dark">Alvartis Pharma</span>
+            <span class="brand-pill-dark">Asofarma</span>
+            <span class="brand-pill-dark">Biomep</span>
+            <span class="brand-pill-dark">Bioresearch</span>
+            <span class="brand-pill-dark">Eriomex</span>
+            <span class="brand-pill-dark">Psicofarma</span>
+            <span class="brand-pill-dark">Innovare</span>
+            <span class="brand-pill-dark">Laboratorios Raam</span>
+            <span class="brand-pill-dark">Landsteiner</span>
+            <span class="brand-pill-dark">Micro Pharmaceuticals</span>
+            <span class="brand-pill-dark">Nirlife</span>
+            <span class="brand-pill-dark">Offenbach</span>
+            <span class="brand-pill-dark">Pizard</span>
+            <span class="brand-pill-dark">Probiomed</span>
+            <span class="brand-pill-dark">Química Sons</span>
+            <span class="brand-pill-dark">Schoen</span>
+            <span class="brand-pill-dark">Solfran</span>
+            <span class="brand-pill-dark">Suanca</span>
+            <span class="brand-pill-dark">Auro Vida</span>
+            <span class="brand-pill-dark">Farmadextrum</span>
+            <span class="brand-pill-dark">Dentilab</span>
+            <span class="brand-pill-dark">Victory</span>
+            <span class="brand-pill-dark">Bonarum</span>
+            <span class="brand-pill-dark">Clean Wipe</span>
+            <span class="brand-pill-dark">Comeco</span>
+            <span class="brand-pill-dark">Controles Gráficos</span>
+            <span class="brand-pill-dark">Degasa</span>
+            <span class="brand-pill-dark">Diafra</span>
+            <span class="brand-pill-dark">Ultra Laboratorios</span>
+            <span class="brand-pill-dark">Edigar</span>
+            <span class="brand-pill-dark">Esteripharma</span>
+            <span class="brand-pill-dark">Farmacéuticos Altamirano</span>
+            <span class="brand-pill-dark">Galia</span>
+            <span class="brand-pill-dark">Intecmed</span>
+            <span class="brand-pill-dark">Interbiol</span>
+            <span class="brand-pill-dark">Jayor</span>
+            <span class="brand-pill-dark">Kendal</span>
+            <span class="brand-pill-dark">Leroy</span>
+            <span class="brand-pill-dark">Selecta</span>
+            <span class="brand-pill-dark">Synthon</span>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="mt-12 reveal">
+          <a href="contactanos.html"
+            class="inline-flex items-center gap-2 bg-[#33cc99] text-white px-7 py-3.5 rounded-full font-bold text-sm hover:bg-[#29a67d] transition-colors">
+            Contáctanos para disponibilidad →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         03 — LICITACIONES
+    ============================= -->
+    <section id="licitaciones" class="py-24 border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section header -->
+        <div class="mb-12 reveal">
+          <div class="flex flex-col md:flex-row md:items-baseline gap-2 md:gap-6">
+            <span class="text-[#33cc99] font-black text-5xl leading-none flex-shrink-0">03</span>
+            <div class="hidden md:block flex-1 border-t border-gray-200 mx-4 self-center"></div>
+            <h2 class="text-2xl md:text-3xl font-black text-gray-900 md:text-right">Licitaciones</h2>
+          </div>
+        </div>
+
+        <!-- Full-width image -->
+        <div class="img-zoom rounded-3xl overflow-hidden mb-16 reveal" style="height: 420px;">
+          <img src="Media/Sign.png"
+            onerror="this.src='https://placehold.co/1400x420/1a2e24/33cc99?text=Licitaciones+y+Adjudicaciones'"
+            alt="Licitaciones" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Intro + experience badge -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+          <div class="md:col-span-2 reveal">
+            <h3 class="text-xl font-black text-gray-900 mb-4">Más de 20 años en la industria</h3>
+            <p class="text-gray-500 font-light leading-relaxed mb-4">
+              Servicio especializado en la preparación y presentación de Licitaciones y adjudicaciones directas.
+              Conocemos plenamente los procesos de búsqueda y presentación ante las principales dependencias de
+              Gobierno.
+            </p>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Con más de 20 años de experiencia en la Industria Farmacéutica, somos el aliado estratégico que necesitas
+              para acceder al sector público.
+            </p>
+          </div>
+          <div class="reveal" style="transition-delay: 0.1s;">
+            <div class="bg-[#1a2e24] rounded-2xl p-6 h-full flex flex-col justify-center">
+              <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-3">Experiencia</p>
+              <p class="text-white font-black leading-none mb-1" style="font-size: 4rem;">20+</p>
+              <p class="text-gray-400 text-sm font-light">años en la Industria<br>Farmacéutica</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two columns: institutions + services -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 reveal">
+
+          <!-- Institutions -->
+          <div>
+            <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-6">Dependencias de Gobierno</p>
+            <div class="space-y-0">
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Oficina de las Naciones Unidas de Servicios para Proyectos (UNOPS)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Instituto de Salud para el Bienestar (INSABI)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Instituto Mexicano del Seguro Social (IMSS)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Instituto de Seguridad y Servicios Sociales de los Trabajadores del
+                  Estado (ISSSTE)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Secretaría de la Defensa Nacional (SEDENA)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Secretaría de Marina (SEMAR)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Secretaría de Salud (Nivel Nacional)</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Secretarías de Salud Estatales</p>
+              </div>
+              <div class="border-t border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">ISSEMYM e Instituto de Salud del Estado de México (ISEM)</p>
+              </div>
+              <div class="border-t border-b border-gray-100 py-3.5 flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#33cc99] mt-1.5 flex-shrink-0"></span>
+                <p class="text-gray-700 text-sm">Hospitales Descentralizados</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Services -->
+          <div>
+            <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-6">Servicios</p>
+            <div class="space-y-5">
+              <div class="bg-[#f5fdf9] rounded-2xl p-5 border border-[#d4ede3]">
+                <h4 class="text-gray-900 font-black text-sm mb-2">Búsqueda de concursos</h4>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">Revisamos todos los medios donde se publican
+                  concursos gubernamentales para identificar oportunidades relevantes.</p>
+              </div>
+              <div class="bg-[#f5fdf9] rounded-2xl p-5 border border-[#d4ede3]">
+                <h4 class="text-gray-900 font-black text-sm mb-2">Preparación de ofertas</h4>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">Realizamos la preparación y presentación
+                  completa de ofertas ante las dependencias correspondientes.</p>
+              </div>
+              <div class="bg-[#f5fdf9] rounded-2xl p-5 border border-[#d4ede3]">
+                <h4 class="text-gray-900 font-black text-sm mb-2">Seguimiento del concurso</h4>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">Damos seguimiento a apertura de ofertas,
+                  fallo del concurso y todas las etapas del proceso.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact CTA -->
+        <div class="mt-12 reveal">
+          <a href="contactanos.html"
+            class="inline-flex items-center gap-2 bg-[#1a2e24] text-white px-7 py-3.5 rounded-full font-bold text-sm hover:bg-[#33cc99] transition-colors">
+            Consulta nuestras licitaciones →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         04 — LOGÍSTICA Y ALMACENAJE
+    ============================= -->
+    <section id="logistica" class="py-24 bg-[#1a2e24]">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section header -->
+        <div class="mb-12 reveal">
+          <div class="flex flex-col md:flex-row md:items-baseline gap-2 md:gap-6">
+            <span class="text-[#33cc99] font-black text-5xl leading-none flex-shrink-0">04</span>
+            <div class="hidden md:block flex-1 border-t border-white/20 mx-4 self-center"></div>
+            <h2 class="text-2xl md:text-3xl font-black text-white md:text-right">Logística y Almacenaje</h2>
+          </div>
+        </div>
+
+        <!-- Large image + intro -->
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-16 items-center">
+          <div class="md:col-span-3 img-zoom rounded-3xl overflow-hidden reveal" style="height: 420px;">
+            <img src="Media/Logistic.png"
+              onerror="this.src='https://placehold.co/900x420/1a2e24/33cc99?text=Logística+y+Almacenaje'"
+              alt="Logística y Almacenaje" class="w-full h-full object-cover">
+          </div>
+          <div class="md:col-span-2 reveal" style="transition-delay: 0.1s;">
+            <h3 class="text-xl font-black text-white mb-4">10+ años de experiencia operativa</h3>
+            <p class="text-gray-400 font-light leading-relaxed mb-6">
+              Nuestros integrantes cuentan con más de 10 años de experiencia. Ponemos a su disposición nuestro servicio
+              de recolección, distribución terrestre, almacenaje y acondicionamiento en las principales dependencias de
+              Gobierno.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <span class="brand-pill-dark">IMSS</span>
+              <span class="brand-pill-dark">ISSSTE</span>
+              <span class="brand-pill-dark">SEDENA</span>
+              <span class="brand-pill-dark">SEMAR</span>
+              <span class="brand-pill-dark">SSA</span>
+              <span class="brand-pill-dark">ISSEMYM</span>
+              <span class="brand-pill-dark">ISEM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two subsections side by side -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <!-- SERVICIOS -->
+          <div class="bg-white rounded-3xl p-8 border border-gray-100 reveal"
+            style="box-shadow: 0 2px 16px rgba(0,0,0,0.05);">
+            <div class="flex items-center gap-3 mb-6">
+              <span class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                style="background:rgba(51,204,153,0.12);">
+                <svg class="w-5 h-5" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                </svg>
+              </span>
+              <h3 class="text-gray-900 font-black text-lg">Servicios de distribución</h3>
+            </div>
+            <div class="space-y-0">
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Revisión de la documentación que ampara el producto recibido.</p>
+              </div>
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Revisión física de piezas, cantidades, lotes y caducidades.</p>
+              </div>
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Fotografías del embarque al momento de la recepción.</p>
+              </div>
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Evidencia física de motivos de rechazo por parte del proveedor.</p>
+              </div>
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Control estricto de acceso al almacén y control de firmas.</p>
+              </div>
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Reportes personalizados: producto recibido y próximo a salir.</p>
+              </div>
+              <div class="border-t border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Reporte detallado de recepción validado por Responsable Sanitario.</p>
+              </div>
+              <div class="border-t border-b border-gray-100 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-600">Horarios flexibles adaptados a la necesidad del cliente.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ALMACENAJE -->
+          <div class="bg-[#0f1f18] rounded-3xl p-8 reveal" style="transition-delay: 0.1s;">
+            <div class="flex items-center gap-3 mb-6">
+              <span class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                style="background:rgba(51,204,153,0.18);">
+                <svg class="w-5 h-5" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+                </svg>
+              </span>
+              <h3 class="text-white font-black text-lg">Almacenaje especializado</h3>
+            </div>
+            <div class="space-y-0">
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Rentabilidad en costos de logística completa (recepción, almacenaje y
+                  distribución).</p>
+              </div>
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Seguridad adicional y resguardo especial a mercancías de alto valor.</p>
+              </div>
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Revisión de limpieza, temperatura y humedad para asegurar la integridad del
+                  producto.</p>
+              </div>
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Control de existencias por cantidades, lotes, caducidades y piezas dañadas.</p>
+              </div>
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Embarque, desembarque, recuento, clasificación y entarimado durante todo el
+                  almacenaje.</p>
+              </div>
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Inventarios exactos y confiables con control de ubicación por lote.</p>
+              </div>
+              <div class="border-t border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Sistema de videovigilancia y sensores de movimiento con agencia de seguridad
+                  calificada.</p>
+              </div>
+              <div class="border-t border-b border-white/10 py-3 flex gap-3 text-sm">
+                <span class="text-[#33cc99] flex-shrink-0">→</span>
+                <p class="text-gray-400">Producto asegurado contra robo y otros siniestros.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact CTA -->
+        <div class="mt-12 reveal">
+          <a href="contactanos.html"
+            class="inline-flex items-center gap-2 bg-[#33cc99] text-white px-7 py-3.5 rounded-full font-bold text-sm hover:bg-[#29a67d] transition-colors">
+            Contáctanos para cotizar →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         BOTTOM CTA
+    ============================= -->
+    <section class="py-20 bg-[#f5fdf9] border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-4">¿Listo para empezar?</p>
+        <h2 class="text-gray-900 font-black text-4xl md:text-5xl leading-tight mb-6">Contáctanos hoy.</h2>
+        <p class="text-gray-500 font-light text-lg mb-10 max-w-md mx-auto">Estamos disponibles para atenderte y
+          ofrecerte la solución que mejor se adapte a tus necesidades.</p>
+        <a href="contactanos.html"
+          class="inline-flex items-center gap-2 bg-[#1a2e24] text-white px-8 py-4 rounded-full font-black text-base hover:bg-[#33cc99] transition-colors">
+          Envíanos un mensaje →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================
+       FOOTER
+  ============================= -->
+  <footer class="bg-[#0f1f18] text-gray-400 pt-10 pb-6">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-8">
+        <div class="flex-shrink-0">
+          <a href="index.html" class="inline-block mb-3">
+            <img src="Media/Logo.png" alt="Yim Distribuciones" class="h-9 w-auto object-contain brightness-0 invert">
+          </a>
+          <p class="text-xs text-gray-500 font-light max-w-xs leading-relaxed">
+            Empresa de capital mexicano con amplia experiencia en la distribución farmacéutica a nivel nacional.
+          </p>
+        </div>
+        <div class="border-t border-gray-800 pt-5 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p class="text-xs text-gray-600 order-2 sm:order-1">Copyright © YIM DISTRIBUCIONES S.A DE C.V 2026</p>
+          <div class="flex items-center gap-3 order-1 sm:order-2">
+            <a href="#" aria-label="Facebook"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="WhatsApp"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll
+    const mainHeader = document.getElementById('main-header');
+    function updateNav() {
+      if (!mainHeader) return;
+      mainHeader.classList.toggle('scrolled', window.scrollY > 60);
+    }
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav();
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
