@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yim Distribuciones</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#33cc99',
+            'primary-dark': '#29a67d',
+            'dark-bg': '#1a2e24',
+            'darker-bg': '#0f1f18',
+          },
+          fontFamily: {
+            sans: ['Lato', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      font-family: 'Lato', sans-serif;
+    }
+
+    .nav-link {
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #33cc99;
+    }
+
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .promo-bar {
+      background-color: #33cc99;
+    }
+
+    /* Scrollbar for stories */
+    .stories-scroll::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .stories-scroll::-webkit-scrollbar-track {
+      background: #f5f5f0;
+    }
+
+    .stories-scroll::-webkit-scrollbar-thumb {
+      background: #33cc99;
+      border-radius: 2px;
+    }
+
+    /* Mobile nav toggle */
+    #mobile-menu {
+      display: none;
+    }
+
+    #mobile-menu.open {
+      display: block;
+    }
+
+    /* Entrance animations for hero */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-text {
+      animation: fadeUp 0.8s ease forwards;
+    }
+
+    .hero-sub {
+      animation: fadeUp 0.8s ease 0.15s forwards;
+      opacity: 0;
+    }
+
+    .hero-cta {
+      animation: fadeUp 0.8s ease 0.3s forwards;
+      opacity: 0;
+    }
+
+    /* Active nav link */
+    .nav-active {
+      color: #33cc99;
+      font-weight: 700;
+    }
+
+    /* ===== Three-segment navbar ===== */
+    #nav-bar {
+      transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    #nav-seg-logo,
+    #nav-seg-links,
+    #nav-seg-cta {
+      transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        border-radius 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        padding 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* When scrolled: bar becomes transparent, each segment becomes its own pill */
+    #main-header.scrolled #nav-bar {
+      background: transparent !important;
+      border-bottom-color: transparent !important;
+      box-shadow: none !important;
+    }
+
+    #main-header.scrolled #nav-seg-logo {
+      background: white;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 10px 20px !important;
+    }
+
+    #main-header.scrolled #nav-seg-links {
+      background: white;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 10px 28px !important;
+    }
+
+    #main-header.scrolled #nav-seg-cta {
+      padding: 6px 0 !important;
+      /* CTA button is already a green pill — just lose the dead space */
+    }
+
+    /* ===== Medicamento animated section ===== */
+    @keyframes med-float {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      33% {
+        transform: translateY(-14px) rotate(0.4deg);
+      }
+
+      66% {
+        transform: translateY(-7px) rotate(-0.4deg);
+      }
+    }
+
+    @keyframes med-glow-inner {
+
+      0%,
+      100% {
+        opacity: 0.12;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.28;
+        transform: scale(1.06);
+      }
+    }
+
+    @keyframes med-glow-outer {
+
+      0%,
+      100% {
+        opacity: 0.06;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.16;
+        transform: scale(1.1);
+      }
+    }
+
+    @keyframes label-dot {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.3;
+      }
+    }
+
+    .med-float {
+      animation: med-float 6s ease-in-out infinite;
+    }
+
+    .med-glow-inner-ring {
+      background: radial-gradient(circle, #33cc99 0%, transparent 65%);
+      animation: med-glow-inner 3s ease-in-out infinite;
+      filter: blur(12px);
+    }
+
+    .med-glow-outer-ring {
+      background: radial-gradient(circle, #33cc99 0%, transparent 65%);
+      animation: med-glow-outer 3s ease-in-out infinite;
+      filter: blur(30px);
+    }
+
+    .label-dot {
+      animation: label-dot 2s ease-in-out infinite;
+    }
+
+    /* Scroll-reveal for this section */
+    .med-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .med-reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .med-reveal-right {
+      opacity: 0;
+      transform: translateX(24px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .med-reveal-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @keyframes draw {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes city-pulse {
+
+      0%,
+      100% {
+        opacity: 0.35;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0;
+        transform: scale(1.8);
+      }
+    }
+
+    .city-ring {
+      transform-origin: center;
+      animation: city-pulse 2.8s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+  <!-- Navigation -->
+  <header id="main-header" class="sticky top-0 z-50">
+
+    <!-- Nav bar — becomes transparent on scroll so individual pills float -->
+    <div id="nav-bar" class="bg-white border-b border-gray-100 shadow-sm">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
+
+        <!-- Segment 1: Logo -->
+        <div id="nav-seg-logo" class="flex items-center py-4">
+          <a href="index.html" class="flex items-center">
+            <img src="Media/Logo.png" alt="Yim Distribuciones" class="h-6 w-auto object-contain">
+          </a>
+        </div>
+
+        <!-- Segment 2: Nav links (hidden on mobile) -->
+        <div id="nav-seg-links" class="hidden md:flex items-center py-4">
+          <nav class="flex items-center gap-8">
+            <a href="index.html" class="text-gray-700 nav-link nav-active font-semibold text-sm">Inicio</a>
+            <a href="servicios.html" class="text-gray-700 nav-link font-semibold text-sm">Servicios</a>
+            <a href="productos.html" class="text-gray-700 nav-link font-semibold text-sm">Productos</a>
+            <a href="nosotros.html" class="text-gray-700 nav-link font-semibold text-sm">Nosotros</a>
+          </nav>
+        </div>
+
+        <!-- Segment 3: CTA button + mobile hamburger -->
+        <div id="nav-seg-cta" class="flex items-center gap-3 py-4">
+          <a href="contactanos.html"
+            class="bg-[#33cc99] text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-[#29a67d] transition-colors">
+            Contáctanos
+          </a>
+          <button id="hamburger-btn" class="md:hidden text-gray-700"
+            onclick="document.getElementById('mobile-menu').classList.toggle('open')">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 px-6 py-4">
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-[#33cc99] font-bold text-sm">Inicio</a>
+        <a href="servicios.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Servicios</a>
+        <a href="productos.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Productos</a>
+        <a href="nosotros.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Nosotros</a>
+        <a href="contactanos.html" class="text-[#33cc99] font-bold text-sm">Contáctanos</a>
+      </nav>
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- ============================
+         HERO SECTION — Mexico Map
+    ============================= -->
+    <section class="min-h-[90vh] flex items-center overflow-hidden relative" style="background-color:#f5fdf9;">
+
+      <!-- ── MAP GRID BACKGROUND ── -->
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" preserveAspectRatio="xMidYMid slice"
+        xmlns="http://www.w3.org/2000/svg" style="z-index:0;">
+        <defs>
+          <!-- Fine grid: city-block lines -->
+          <pattern id="grid-fine" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(51,204,153,0.13)" stroke-width="0.7" />
+          </pattern>
+          <!-- Major grid: avenue lines every 4 blocks -->
+          <pattern id="grid-major" x="0" y="0" width="160" height="160" patternUnits="userSpaceOnUse">
+            <path d="M 160 0 L 0 0 0 160" fill="none" stroke="rgba(51,204,153,0.22)" stroke-width="1.2" />
+          </pattern>
+        </defs>
+
+        <!-- Base light mint fill -->
+        <rect width="100%" height="100%" fill="url(#grid-fine)" />
+        <rect width="100%" height="100%" fill="url(#grid-major)" />
+
+        <!-- Soft top-left mint wash -->
+        <ellipse cx="0" cy="0" rx="500" ry="400"
+          fill="radial-gradient(circle, rgba(51,204,153,0.09) 0%, transparent 70%)" opacity="0.6" />
+        <circle cx="0" cy="0" r="480" fill="rgba(51,204,153,0.06)" />
+
+        <!-- Faint diagonal route arcs crossing the background (highway feel) -->
+        <!-- Route sweep: lower-left to upper-right -->
+        <path d="M -60,700 C 200,480 500,320 1400,80" fill="none" stroke="rgba(51,204,153,0.18)" stroke-width="2.5"
+          stroke-dasharray="12 10" stroke-linecap="round" />
+        <!-- Route sweep: left to right mid -->
+        <path d="M -60,400 C 300,350 700,300 1400,260" fill="none" stroke="rgba(51,204,153,0.12)" stroke-width="1.5"
+          stroke-dasharray="8 12" stroke-linecap="round" />
+        <!-- Curve from bottom toward right -->
+        <path d="M 200,800 C 400,600 700,400 1100,200" fill="none" stroke="rgba(51,204,153,0.1)" stroke-width="2"
+          stroke-dasharray="10 14" stroke-linecap="round" />
+
+        <!-- Location pin dots along routes -->
+        <circle cx="220" cy="630" r="4" fill="rgba(51,204,153,0.3)" />
+        <circle cx="220" cy="630" r="8" fill="none" stroke="rgba(51,204,153,0.2)" stroke-width="1" />
+        <circle cx="560" cy="490" r="4" fill="rgba(51,204,153,0.3)" />
+        <circle cx="560" cy="490" r="8" fill="none" stroke="rgba(51,204,153,0.2)" stroke-width="1" />
+        <circle cx="900" cy="340" r="4" fill="rgba(51,204,153,0.25)" />
+        <circle cx="900" cy="340" r="8" fill="none" stroke="rgba(51,204,153,0.15)" stroke-width="1" />
+      </svg>
+
+      <!-- Radial light accent: behind text -->
+      <div class="absolute left-0 top-1/2 -translate-y-1/2 pointer-events-none"
+        style="width:600px;height:600px;background:radial-gradient(circle,rgba(51,204,153,0.1) 0%,transparent 65%);transform:translate(-25%,-50%);z-index:0;">
+      </div>
+
+      <div
+        class="max-w-7xl mx-auto px-6 py-16 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+
+        <!-- LEFT: Text -->
+        <div>
+          <!-- Label badge -->
+          <span
+            class="inline-block bg-[#33cc99] text-white text-xs font-black px-4 py-1.5 rounded-full tracking-widest uppercase mb-5">
+            Yim Distribuciones
+          </span>
+
+          <h1 class="hero-text font-black leading-[1.08] text-gray-900 mb-4"
+            style="font-size: clamp(2.8rem, 5vw, 4rem);">
+            Distribución<br>farmacéutica<br>en todo México.
+          </h1>
+
+          <p class="hero-text font-bold mb-5 text-[#33cc99]" style="font-size:1.2rem;">
+            Trabajamos con equipo especializado y refrigerado.
+          </p>
+
+          <p class="hero-sub text-gray-500 text-base mb-8 max-w-sm font-light leading-relaxed">
+            Distribuidores de medicamento y material de curación a nivel nacional. Damos servicio al sector privado y al
+            gobierno con los más altos estándares de calidad y confiabilidad.
+          </p>
+
+          <!-- CTA -->
+          <div class="hero-cta mb-10">
+            <a href="contactanos.html"
+              class="inline-flex items-center gap-2 text-white font-bold px-7 py-3.5 rounded-full transition-all hover:opacity-90 hover:scale-105"
+              style="background:linear-gradient(135deg,#1a2e24 0%,#2a4a36 100%);box-shadow:0 8px 24px rgba(26,46,36,0.25);">
+              Contáctanos →
+            </a>
+          </div>
+
+          <!-- Trust badge pills -->
+          <div class="hero-cta">
+            <div class="inline-flex flex-wrap gap-3 bg-white/70 backdrop-blur-sm rounded-2xl p-3"
+              style="box-shadow:0 2px 16px rgba(51,204,153,0.1);">
+
+              <div class="flex items-center gap-2 bg-white rounded-xl px-3 py-2"
+                style="box-shadow:0 1px 6px rgba(0,0,0,0.07);">
+                <span class="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0"
+                  style="background:linear-gradient(135deg,#33cc99,#1a9e73);">
+                  <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </span>
+                <span class="text-gray-700 text-xs font-semibold">Sector Privado</span>
+              </div>
+
+              <div class="flex items-center gap-2 bg-white rounded-xl px-3 py-2"
+                style="box-shadow:0 1px 6px rgba(0,0,0,0.07);">
+                <span class="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0"
+                  style="background:linear-gradient(135deg,#33cc99,#1a9e73);">
+                  <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                      d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  </svg>
+                </span>
+                <span class="text-gray-700 text-xs font-semibold">Sector Gobierno</span>
+              </div>
+
+              <div class="flex items-center gap-2 bg-white rounded-xl px-3 py-2"
+                style="box-shadow:0 1px 6px rgba(0,0,0,0.07);">
+                <span class="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0"
+                  style="background:linear-gradient(135deg,#38bdf8,#0ea5e9);">
+                  <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                      d="M12 3v18M3 12h18M5.636 5.636l12.728 12.728M18.364 5.636L5.636 18.364" />
+                  </svg>
+                </span>
+                <span class="text-gray-700 text-xs font-semibold">Cadena de frío</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Animated Mexico Map -->
+        <div class="flex justify-center md:justify-end">
+          <div class="relative w-full" style="max-width:580px;">
+
+            <!-- Outer glow ring behind card -->
+            <div class="absolute inset-0 rounded-3xl pointer-events-none"
+              style="box-shadow:0 0 80px rgba(51,204,153,0.18);"></div>
+
+            <!-- Map card -->
+            <div class="rounded-3xl overflow-hidden relative"
+              style="background:#071510;border:1px solid rgba(51,204,153,0.25);box-shadow:0 32px 80px rgba(0,0,0,0.6),0 0 0 1px rgba(51,204,153,0.1);">
+
+              <svg viewBox="0 0 580 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+                <defs>
+                  <filter id="glow-city" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="4" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                  <filter id="glow-truck" x="-100%" y="-100%" width="300%" height="300%">
+                    <feGaussianBlur stdDeviation="6" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                  <radialGradient id="mapGlow" cx="65%" cy="55%" r="55%">
+                    <stop offset="0%" stop-color="rgba(51,204,153,0.12)" />
+                    <stop offset="100%" stop-color="rgba(51,204,153,0)" />
+                  </radialGradient>
+                  <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <circle cx="14" cy="14" r="0.7" fill="rgba(51,204,153,0.18)" />
+                  </pattern>
+                </defs>
+
+                <!-- BG -->
+                <rect width="580" height="420" fill="#071510" />
+                <rect width="580" height="420" fill="url(#dotGrid)" />
+                <rect width="580" height="420" fill="url(#mapGlow)" />
+
+                <!-- ── BAJA CALIFORNIA PENINSULA ── -->
+                <!-- W coast: Tijuana→Cabo San Lucas; E coast back via Gulf of California -->
+                <path d="M 50,63 C 53,68 56,72 56,72 L 67,94 L 70,101
+                         C 88,110 104,118 104,118 C 124,142 141,163 141,163
+                         C 150,179 157,192 157,192 L 162,211
+                         C 166,206 170,202 170,202 C 163,196 159,192 159,192
+                         C 150,176 145,163 145,163 C 133,152 126,143 126,143
+                         C 102,112 84,87 84,87 L 74,61 Z" fill="rgba(51,204,153,0.09)" stroke="rgba(51,204,153,0.5)"
+                  stroke-width="1.3" stroke-linejoin="round" />
+
+                <!-- ── MEXICO MAINLAND OUTLINE ── -->
+                <!-- CW: NW corner (San Luis RC) → N border → Gulf coast → Yucatan → S → Pacific coast -->
+                <path d="M 85,63
+                         C 96,72 105,81 105,81
+                         C 128,100 145,116 145,116 C 146,126 147,134 147,134
+                         C 164,152 177,166 177,166 C 191,175 202,182 202,182
+                         C 211,195 218,205 218,205 C 228,228 237,246 237,246
+                         C 244,259 251,269 251,269 C 290,289 321,304 321,304
+                         C 360,310 395,314 395,314 C 421,326 442,334 442,334
+                         C 476,308 504,278 504,278 C 512,264 518,252 518,252
+                         C 524,244 528,238 528,238
+                         C 505,237 483,236 483,236 C 475,248 469,258 469,258
+                         C 449,274 432,286 432,286
+                         C 404,276 380,268 380,268 C 365,242 353,221 353,221
+                         C 357,190 359,165 359,165 C 352,163 346,162 346,162
+                         C 335,150 327,140 327,140 C 314,130 305,122 305,122
+                         C 272,114 245,108 245,108
+                         C 230,90 218,75 218,75 C 188,78 162,81 162,81
+                         C 153,81 147,81 147,81 Z" fill="rgba(51,204,153,0.1)" stroke="rgba(51,204,153,0.55)"
+                  stroke-width="1.5" stroke-linejoin="round" />
+
+                <!-- ── ROUTE GLOW TRACKS (wide, faint) ── -->
+                <!-- Guadalajara → CDMX → Veracruz (accurate positions) -->
+                <path fill="none" stroke="rgba(51,204,153,0.18)" stroke-width="9" stroke-linecap="round"
+                  d="M 266,245 C 295,250 320,258 333,264 C 355,264 368,267 380,268" />
+                <!-- CDMX → Monterrey -->
+                <path fill="none" stroke="rgba(51,204,153,0.18)" stroke-width="9" stroke-linecap="round"
+                  d="M 333,264 C 328,230 322,198 314,168" />
+                <!-- CDMX → Mérida -->
+                <path fill="none" stroke="rgba(51,204,153,0.18)" stroke-width="9" stroke-linecap="round"
+                  d="M 333,264 C 370,258 420,248 484,240" />
+
+                <!-- ── ANIMATED ROUTE LINES ── -->
+                <!-- Route 1: Guadalajara → CDMX → Veracruz -->
+                <path id="r1" fill="none" stroke="#33cc99" stroke-width="2.5" stroke-linecap="round"
+                  stroke-dasharray="450" stroke-dashoffset="450"
+                  style="animation: draw 2.8s cubic-bezier(.4,0,.2,1) 0.4s forwards;"
+                  d="M 266,245 C 295,250 320,258 333,264 C 355,264 368,267 380,268" />
+
+                <!-- Route 2: CDMX → Monterrey -->
+                <path id="r2" fill="none" stroke="#33cc99" stroke-width="2.5" stroke-linecap="round"
+                  stroke-dasharray="320" stroke-dashoffset="320"
+                  style="animation: draw 2.2s cubic-bezier(.4,0,.2,1) 1.4s forwards;"
+                  d="M 333,264 C 328,230 322,198 314,168" />
+
+                <!-- Route 3: CDMX → Mérida -->
+                <path id="r3" fill="none" stroke="#33cc99" stroke-width="2.5" stroke-linecap="round"
+                  stroke-dasharray="380" stroke-dashoffset="380"
+                  style="animation: draw 2.4s cubic-bezier(.4,0,.2,1) 2.2s forwards;"
+                  d="M 333,264 C 370,258 420,248 484,240" />
+
+                <!-- ── CITY NODES ── -->
+                <!-- Guadalajara: lon=-103.35, lat=20.67 → (266,245) -->
+                <circle cx="266" cy="245" r="20" fill="none" stroke="#33cc99" stroke-width="1" class="city-ring"
+                  style="animation-delay:0s;" />
+                <circle cx="266" cy="245" r="9" fill="none" stroke="#33cc99" stroke-width="1.2" opacity="0.5" />
+                <circle cx="266" cy="245" r="5" fill="#33cc99" filter="url(#glow-city)" />
+                <text x="266" y="265" text-anchor="middle" font-size="10" fill="#6ee7c0" font-family="Lato,sans-serif"
+                  font-weight="700">Guadalajara</text>
+
+                <!-- CDMX: lon=-99.13, lat=19.43 → (333,264) -->
+                <circle cx="333" cy="264" r="24" fill="none" stroke="#33cc99" stroke-width="1" class="city-ring"
+                  style="animation-delay:0.4s;" />
+                <circle cx="333" cy="264" r="11" fill="none" stroke="#33cc99" stroke-width="1.5" opacity="0.6" />
+                <circle cx="333" cy="264" r="6" fill="#33cc99" filter="url(#glow-city)" />
+                <text x="333" y="286" text-anchor="middle" font-size="10" fill="#6ee7c0" font-family="Lato,sans-serif"
+                  font-weight="700">CDMX</text>
+
+                <!-- Monterrey: lon=-100.32, lat=25.67 → (314,168) -->
+                <circle cx="314" cy="168" r="18" fill="none" stroke="#33cc99" stroke-width="1" class="city-ring"
+                  style="animation-delay:0.9s;" />
+                <circle cx="314" cy="168" r="8" fill="none" stroke="#33cc99" stroke-width="1.2" opacity="0.5" />
+                <circle cx="314" cy="168" r="5" fill="#33cc99" filter="url(#glow-city)" />
+                <text x="314" y="188" text-anchor="middle" font-size="10" fill="#6ee7c0" font-family="Lato,sans-serif"
+                  font-weight="700">Monterrey</text>
+
+                <!-- Veracruz: lon=-96.13, lat=19.2 → (380,268) -->
+                <circle cx="380" cy="268" r="13" fill="none" stroke="#4ade80" stroke-width="1" class="city-ring"
+                  style="animation-delay:1.3s;" />
+                <circle cx="380" cy="268" r="5" fill="#4ade80" filter="url(#glow-city)" />
+                <text x="380" y="287" text-anchor="middle" font-size="9.5" fill="#6ee7c0"
+                  font-family="Lato,sans-serif">Veracruz</text>
+
+                <!-- Mérida: lon=-89.6, lat=20.97 → (484,240) -->
+                <circle cx="484" cy="240" r="13" fill="none" stroke="#4ade80" stroke-width="1" class="city-ring"
+                  style="animation-delay:1.8s;" />
+                <circle cx="484" cy="240" r="5" fill="#4ade80" filter="url(#glow-city)" />
+                <text x="484" y="259" text-anchor="middle" font-size="9.5" fill="#6ee7c0"
+                  font-family="Lato,sans-serif">Mérida</text>
+
+                <!-- ── MOVING DELIVERY DOTS ── -->
+                <!-- Truck A: Guadalajara → CDMX → Veracruz -->
+                <g filter="url(#glow-truck)">
+                  <circle r="8" fill="#33cc99" opacity="0.9">
+                    <animateMotion dur="5s" repeatCount="indefinite" begin="3.4s">
+                      <mpath href="#r1" />
+                    </animateMotion>
+                  </circle>
+                  <circle r="4" fill="white" opacity="0.95">
+                    <animateMotion dur="5s" repeatCount="indefinite" begin="3.4s">
+                      <mpath href="#r1" />
+                    </animateMotion>
+                  </circle>
+                </g>
+
+                <!-- Truck B: CDMX → Monterrey -->
+                <g filter="url(#glow-truck)">
+                  <circle r="8" fill="#33cc99" opacity="0.9">
+                    <animateMotion dur="4.5s" repeatCount="indefinite" begin="5.5s">
+                      <mpath href="#r2" />
+                    </animateMotion>
+                  </circle>
+                  <circle r="4" fill="white" opacity="0.95">
+                    <animateMotion dur="4.5s" repeatCount="indefinite" begin="5.5s">
+                      <mpath href="#r2" />
+                    </animateMotion>
+                  </circle>
+                </g>
+
+                <!-- Truck C: CDMX → Mérida (offset) -->
+                <g filter="url(#glow-truck)">
+                  <circle r="8" fill="#33cc99" opacity="0.9">
+                    <animateMotion dur="5.5s" repeatCount="indefinite" begin="7.5s">
+                      <mpath href="#r3" />
+                    </animateMotion>
+                  </circle>
+                  <circle r="4" fill="white" opacity="0.95">
+                    <animateMotion dur="5.5s" repeatCount="indefinite" begin="7.5s">
+                      <mpath href="#r3" />
+                    </animateMotion>
+                  </circle>
+                </g>
+
+                <!-- ── BOTTOM LEGEND ── -->
+                <rect x="16" y="388" width="175" height="24" rx="7" fill="rgba(51,204,153,0.12)"
+                  stroke="rgba(51,204,153,0.3)" stroke-width="1" />
+                <circle cx="33" cy="400" r="4" fill="#33cc99" />
+                <text x="46" y="404" font-size="10" fill="#6ee7c0" font-family="Lato,sans-serif" font-weight="600">Rutas
+                  de distribución activas</text>
+
+                <!-- ── TOP-RIGHT TAG ── -->
+                <rect x="428" y="14" width="138" height="24" rx="7" fill="rgba(51,204,153,0.12)"
+                  stroke="rgba(51,204,153,0.3)" stroke-width="1" />
+                <text x="497" y="30" font-size="10" fill="#6ee7c0" text-anchor="middle" font-family="Lato,sans-serif"
+                  font-weight="700">Cobertura Nacional</text>
+              </svg>
+
+              <!-- Stats row inside card bottom -->
+              <div class="flex items-center justify-between px-5 py-3"
+                style="background:rgba(51,204,153,0.06);border-top:1px solid rgba(51,204,153,0.15);">
+                <div class="text-center">
+                  <p class="text-white font-black text-lg leading-none">32</p>
+                  <p class="text-xs font-light" style="color:rgba(255,255,255,0.45);">estados</p>
+                </div>
+                <div class="w-px h-8" style="background:rgba(51,204,153,0.2);"></div>
+                <div class="text-center">
+                  <p class="text-white font-black text-lg leading-none">500+</p>
+                  <p class="text-xs font-light" style="color:rgba(255,255,255,0.45);">clientes</p>
+                </div>
+                <div class="w-px h-8" style="background:rgba(51,204,153,0.2);"></div>
+                <div class="text-center">
+                  <p class="font-black text-lg leading-none" style="color:#33cc99;">24/7</p>
+                  <p class="text-xs font-light" style="color:rgba(255,255,255,0.45);">operación</p>
+                </div>
+                <div class="w-px h-8" style="background:rgba(51,204,153,0.2);"></div>
+                <div class="text-center">
+                  <p class="font-black text-lg leading-none" style="color:#38bdf8;">2–8°C</p>
+                  <p class="text-xs font-light" style="color:rgba(255,255,255,0.45);">cadena de frío</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Floating badge: Entrega puntual -->
+            <div class="absolute -top-4 -left-4 hidden md:flex items-center gap-2 bg-white rounded-2xl px-3 py-2.5"
+              style="box-shadow:0 8px 24px rgba(0,0,0,0.25);">
+              <span class="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
+                style="background:linear-gradient(135deg,#33cc99,#1a9e73);">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs font-black text-gray-800 leading-none">Entrega</p>
+                <p class="text-xs text-gray-400 font-light">Puntual</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         TRUST BAR — Confianza de
+    ============================= -->
+    <div class="bg-[#0f1f18] py-3 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+        <span class="text-gray-500 text-xs font-bold tracking-widest uppercase flex-shrink-0">Confianza de</span>
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+
+          <div class="flex items-center gap-1.5">
+            <span class="text-[#33cc99] text-xs">✦</span>
+            <span class="text-gray-300 text-sm font-semibold">IMSS</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="text-[#33cc99] text-xs">✦</span>
+            <span class="text-gray-300 text-sm font-semibold">ISSSTE</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="text-[#33cc99] text-xs">✦</span>
+            <span class="text-gray-300 text-sm font-semibold">Farmacias del Ahorro</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="text-[#33cc99] text-xs">✦</span>
+            <span class="text-gray-300 text-sm font-semibold">Cruz Verde</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="text-[#33cc99] text-xs">✦</span>
+            <span class="text-gray-300 text-sm font-semibold">Hospitales Privados</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================
+         SERVICES SECTION
+    ============================= -->
+    <section class="bg-white py-20">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+          <div class="max-w-md">
+            <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-3">Nuestros Servicios</p>
+            <h2 class="text-gray-900 font-black leading-tight" style="font-size: clamp(2.2rem, 4vw, 3.2rem);">
+              Todo lo que<br>necesitas.
+            </h2>
+          </div>
+          <div class="mt-6 md:mt-0 md:text-right max-w-xs md:ml-auto">
+            <p class="text-gray-400 text-sm font-light leading-relaxed">
+              Soluciones de distribución farmacéutica diseñadas para cumplir con los estándares más exigentes del
+              mercado.
+            </p>
+          </div>
+        </div>
+
+        <!-- Services Grid 3×2 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+          <!-- Card 1 — Cadena de Frío -->
+          <div class="bg-[#1a2e24] rounded-2xl p-7 card-hover flex flex-col gap-4">
+            <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+              style="background:rgba(51,204,153,0.18);">
+              <svg class="w-6 h-6" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 3v18M3 12h18M5.636 5.636l12.728 12.728M18.364 5.636L5.636 18.364" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="text-white font-black text-lg mb-2">Cadena de Frío</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Transporte refrigerado con monitoreo continuo de temperatura para medicamentos sensibles.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 — Sector Gobierno -->
+          <div class="bg-[#1a2e24] rounded-2xl p-7 card-hover flex flex-col gap-4">
+            <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+              style="background:rgba(51,204,153,0.18);">
+              <svg class="w-6 h-6" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="text-white font-black text-lg mb-2">Sector Gobierno</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Licitaciones y contratos con instituciones públicas. Cumplimiento normativo garantizado.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 — Sector Privado -->
+          <div class="bg-[#1a2e24] rounded-2xl p-7 card-hover flex flex-col gap-4">
+            <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+              style="background:rgba(51,204,153,0.18);">
+              <svg class="w-6 h-6" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="text-white font-black text-lg mb-2">Sector Privado</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Servicio personalizado para clínicas, hospitales y cadenas de farmacias a nivel nacional.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 — Distribución Nacional -->
+          <div class="bg-[#1a2e24] rounded-2xl p-7 card-hover flex flex-col gap-4">
+            <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+              style="background:rgba(51,204,153,0.18);">
+              <svg class="w-6 h-6" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="text-white font-black text-lg mb-2">Distribución Nacional</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Red de entrega con cobertura en todo el país, rutas optimizadas y tiempos cumplidos.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 5 — Material de Curación -->
+          <div class="bg-[#1a2e24] rounded-2xl p-7 card-hover flex flex-col gap-4">
+            <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+              style="background:rgba(51,204,153,0.18);">
+              <svg class="w-6 h-6" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="text-white font-black text-lg mb-2">Material de Curación</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Distribución especializada de insumos médicos y material de curación certificado.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 6 — Trazabilidad -->
+          <div class="bg-[#1a2e24] rounded-2xl p-7 card-hover flex flex-col gap-4">
+            <span class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+              style="background:rgba(51,204,153,0.18);">
+              <svg class="w-6 h-6" style="color:#33cc99;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="text-white font-black text-lg mb-2">Trazabilidad</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Sistema de seguimiento en tiempo real para cada embarque. Transparencia total en la cadena.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         PRODUCTS SECTION
+    ============================= -->
+    <section class="bg-[#1a2e24] py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+          <div class="max-w-lg">
+            <h2 class="text-white text-4xl md:text-5xl font-black leading-tight">
+              Nuestros productos.
+            </h2>
+          </div>
+          <div class="mt-6 md:mt-0 md:text-right">
+            <p class="text-gray-400 text-sm mb-3 max-w-xs md:ml-auto font-light">
+              Medicamento y material de curación distribuido con los más altos estándares de calidad.
+            </p>
+            <a href="productos.html"
+              class="text-[#33cc99] font-bold flex items-center gap-1 text-sm hover:gap-3 transition-all md:justify-end">
+              Ver todos
+              <svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" fill="none" viewBox="0 0 11 11">
+                <path fill="#33cc99" fill-rule="evenodd"
+                  d="M5.5 0 11 5.5 5.5 11 4.406 9.906l3.631-3.632H0V4.726h8.037L4.406 1.094 5.5 0Z"
+                  clip-rule="evenodd" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product Cards Grid — 3 products -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+
+          <!-- Card 1 — Oxímetro -->
+          <div class="bg-white border border-gray-100 rounded-2xl overflow-hidden card-hover flex flex-col"
+            style="box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+            <div class="p-5 pb-3">
+              <span class="bg-[#33cc99] text-white text-xs font-bold px-3 py-1 rounded-full">Disponible</span>
+              <div class="mt-4">
+                <p class="text-gray-900 font-bold text-xl leading-tight">Oxímetro</p>
+                <p class="text-gray-500 text-sm font-light mt-1">Medición de saturación de oxígeno en sangre con alta
+                  precisión.</p>
+              </div>
+            </div>
+            <div class="px-4 flex-1 flex items-center justify-center py-6">
+              <img src="Media/Oximetro.PNG" alt="Oxímetro" class="w-full rounded-xl object-cover">
+            </div>
+            <div class="p-5 pt-2">
+              <a href="contactanos.html"
+                class="border border-[#33cc99] text-[#33cc99] px-4 py-2 rounded-full text-sm font-bold hover:bg-[#33cc99] hover:text-white transition-colors w-full block text-center">
+                Contactar
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2 — Prozeux -->
+          <div class="bg-white border border-gray-100 rounded-2xl overflow-hidden card-hover flex flex-col"
+            style="box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+            <div class="p-5 pb-3">
+              <span class="bg-[#33cc99] text-white text-xs font-bold px-3 py-1 rounded-full">Disponible</span>
+              <div class="mt-4">
+                <p class="text-gray-900 font-bold text-xl leading-tight">Prozeux</p>
+                <p class="text-gray-500 text-sm font-light mt-1">Producto farmacéutico de alta calidad distribuido a
+                  nivel nacional.</p>
+              </div>
+            </div>
+            <div class="px-4 flex-1 flex items-center justify-center py-6">
+              <img src="Media/Prozeuz.PNG" alt="Prozeux" class="w-full rounded-xl object-cover">
+            </div>
+            <div class="p-5 pt-2">
+              <a href="contactanos.html"
+                class="border border-[#33cc99] text-[#33cc99] px-4 py-2 rounded-full text-sm font-bold hover:bg-[#33cc99] hover:text-white transition-colors w-full block text-center">
+                Contactar
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3 — Concentrador de Oxígeno -->
+          <div class="bg-white border border-gray-100 rounded-2xl overflow-hidden card-hover flex flex-col"
+            style="box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+            <div class="p-5 pb-3">
+              <span class="bg-[#33cc99] text-white text-xs font-bold px-3 py-1 rounded-full">Disponible</span>
+              <div class="mt-4">
+                <p class="text-gray-900 font-bold text-xl leading-tight">Concentrador de Oxígeno</p>
+                <p class="text-gray-500 text-sm font-light mt-1">Equipo médico para terapia de oxígeno domiciliaria e
+                  institucional.</p>
+              </div>
+            </div>
+            <div class="px-4 flex-1 flex items-center justify-center py-6">
+              <img src="Media/Concentrador.png" alt="Concentrador de Oxígeno" class="w-full rounded-xl object-cover">
+            </div>
+            <div class="p-5 pt-2">
+              <a href="contactanos.html"
+                class="border border-[#33cc99] text-[#33cc99] px-4 py-2 rounded-full text-sm font-bold hover:bg-[#33cc99] hover:text-white transition-colors w-full block text-center">
+                Contactar
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SERVICES SECTION
+    ============================= -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="inline-block bg-[#33cc99] text-white text-xs font-bold px-3 py-1 rounded-full tracking-wide uppercase mb-6">
+            Nuestros Servicios
+          </span>
+          <h2 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-5">
+            Escoge el servicio que<br>mejor se ajuste a ti.
+          </h2>
+          <p class="text-gray-500 text-lg font-light max-w-2xl mx-auto leading-relaxed">
+            Sabemos lo difícil que puede ser para una compañía modificar sus procesos. Por este motivo estamos
+            disponibles y dispuestos a ayudarte en todo momento.
+          </p>
+        </div>
+
+        <!-- 4 service cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Service 1 -->
+          <div
+            class="border border-gray-100 rounded-2xl p-8 hover:border-[#33cc99] hover:shadow-lg transition-all group">
+            <div
+              class="w-12 h-12 bg-[#f0f7f4] rounded-xl flex items-center justify-center mb-5 group-hover:bg-[#33cc99] transition-colors">
+              <svg class="w-6 h-6 text-[#33cc99] group-hover:text-white transition-colors" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+              </svg>
+            </div>
+            <h3 class="text-gray-900 font-black text-xl mb-3">Medicamento Y Material De Curación</h3>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Comercializamos medicamento y material de curación al Sector Salud público y privado, en todo México.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div
+            class="border border-gray-100 rounded-2xl p-8 hover:border-[#33cc99] hover:shadow-lg transition-all group">
+            <div
+              class="w-12 h-12 bg-[#f0f7f4] rounded-xl flex items-center justify-center mb-5 group-hover:bg-[#33cc99] transition-colors">
+              <svg class="w-6 h-6 text-[#33cc99] group-hover:text-white transition-colors" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="text-gray-900 font-black text-xl mb-3">Asuntos Regulatorios Y Gestión De Calidad</h3>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Apoyamos con el cumplimiento de normatividad nacional e internacional en el área médica y más.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div
+            class="border border-gray-100 rounded-2xl p-8 hover:border-[#33cc99] hover:shadow-lg transition-all group">
+            <div
+              class="w-12 h-12 bg-[#f0f7f4] rounded-xl flex items-center justify-center mb-5 group-hover:bg-[#33cc99] transition-colors">
+              <svg class="w-6 h-6 text-[#33cc99] group-hover:text-white transition-colors" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+            </div>
+            <h3 class="text-gray-900 font-black text-xl mb-3">Licitaciones</h3>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Servicio especializado en licitación y adjudicaciones directas, nos encargamos de su preparación y
+              presentación.
+            </p>
+          </div>
+
+          <!-- Service 4 -->
+          <div
+            class="border border-gray-100 rounded-2xl p-8 hover:border-[#33cc99] hover:shadow-lg transition-all group">
+            <div
+              class="w-12 h-12 bg-[#f0f7f4] rounded-xl flex items-center justify-center mb-5 group-hover:bg-[#33cc99] transition-colors">
+              <svg class="w-6 h-6 text-[#33cc99] group-hover:text-white transition-colors" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+              </svg>
+            </div>
+            <h3 class="text-gray-900 font-black text-xl mb-3">Logística Y Almacenaje</h3>
+            <p class="text-gray-500 font-light leading-relaxed">
+              Transportamos y almacenamos los productos bajo los más altos estándares de calidad, creados a la medida y
+              necesidades de cada cliente.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         MEDICAMENTO ANIMATED SECTION
+    ============================= -->
+    <section class="bg-white py-24 relative overflow-hidden">
+      <!-- Subtle ambient glow -->
+      <div class="absolute inset-0 pointer-events-none"
+        style="background: radial-gradient(ellipse 55% 65% at 50% 50%, rgba(51,204,153,0.07) 0%, transparent 70%);">
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+
+          <!-- Left: Animated text -->
+          <div>
+            <p class="flex items-center gap-2 text-[#33cc99] text-xs font-bold tracking-widest uppercase mb-5">
+              <span class="label-dot w-2 h-2 bg-[#33cc99] rounded-full inline-block"></span>
+              Medicamento Y Material De Curación
+            </p>
+
+            <h2 class="med-reveal text-gray-900 text-3xl md:text-4xl font-black leading-tight mb-8">
+              Calidad farmacéutica que llega a donde más se necesita.
+            </h2>
+
+            <!-- Animated stat card -->
+            <div class="med-reveal border border-gray-100 rounded-2xl p-5 mb-5"
+              style="transition-delay: 0.1s; box-shadow: 0 2px 16px rgba(51,204,153,0.08);">
+              <p class="text-gray-400 text-sm font-light mb-2">Distribuimos a todo el Sector Salud</p>
+              <div class="flex items-end gap-2">
+                <span class="text-[#33cc99] font-black counter-value" style="font-size: 3rem; line-height: 1;"
+                  data-target="32">0</span>
+                <span class="text-gray-700 text-xl font-bold mb-1">estados</span>
+              </div>
+            </div>
+
+            <p class="med-reveal text-gray-400 text-xs leading-relaxed" style="transition-delay: 0.2s;">
+              Sector público y privado en toda la República Mexicana
+            </p>
+          </div>
+
+          <!-- Center: Animated 480×480 webp (white-background image) -->
+          <div class="flex justify-center">
+            <div class="relative" style="width: 480px; max-width: 100%;">
+              <!-- Outer ambient glow behind card -->
+              <div class="med-glow-outer-ring absolute -inset-10 rounded-3xl"></div>
+              <!-- Inner glow halo -->
+              <div class="med-glow-inner-ring absolute -inset-3 rounded-3xl"></div>
+              <!-- White card container: frames the white-bg product image cleanly -->
+              <div class="med-float relative z-10 bg-white rounded-3xl p-5"
+                style="box-shadow: 0 32px 64px rgba(51,204,153,0.15), 0 8px 24px rgba(0,0,0,0.08), 0 0 0 1px rgba(51,204,153,0.2);">
+                <img src="Media/Capsule.webp"
+                  onerror="this.src='https://placehold.co/480x480/ffffff/1a2e24?text=Medicamento+%26+Curación'"
+                  alt="Medicamento y Material de Curación" class="w-full rounded-2xl object-contain"
+                  style="width: 100%; height: 440px;">
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Feature breakdown -->
+          <div class="space-y-8">
+            <div class="med-reveal-right">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-8 h-px bg-[#33cc99]"></div>
+                <h3 class="text-[#33cc99] text-xs font-black tracking-widest uppercase">Medicamento</h3>
+              </div>
+              <p class="text-gray-400 text-sm font-light leading-relaxed">
+                Comercializamos medicamento de patente y genérico al Sector Salud público y privado, asegurando la
+                cadena de frío y la trazabilidad en cada entrega.
+              </p>
+            </div>
+
+            <div class="border-t border-gray-200 pt-8 med-reveal-right" style="transition-delay: 0.15s;">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-8 h-px bg-[#33cc99]"></div>
+                <h3 class="text-[#33cc99] text-xs font-black tracking-widest uppercase">Material De Curación</h3>
+              </div>
+              <p class="text-gray-400 text-sm font-light leading-relaxed">
+                Distribuimos material de curación, equipo médico y dispositivos de diagnóstico con los más altos
+                estándares de calidad y normativa sanitaria vigente.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         NOSOTROS SECTION
+    ============================= -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+
+          <!-- Text -->
+          <div>
+            <p class="text-gray-400 text-sm font-medium tracking-wider uppercase mb-4">
+              Yim 【 Nosotros 】
+            </p>
+            <h2 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-6">
+              Empresa mexicana con experiencia farmacéutica.
+            </h2>
+            <p class="text-gray-500 text-lg font-light leading-relaxed mb-8">
+              Somos una empresa de capital totalmente mexicano, con solidez moral y financiera, formada por personal con
+              amplia experiencia en la Industria farmacéutica.
+            </p>
+            <a href="nosotros.html"
+              class="border-2 border-gray-900 text-gray-900 px-6 py-3 rounded-full font-bold inline-flex items-center gap-3 hover:bg-gray-900 hover:text-white transition-all group">
+              Conócenos hoy
+              <span
+                class="bg-[#1a2e24] group-hover:bg-[#33cc99] rounded-full w-8 h-8 flex items-center justify-center transition-colors">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M12 8L6 12L6 4L12 8Z" fill="white" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <!-- Visual -->
+          <div class="flex justify-center">
+            <div class="relative">
+              <div class="absolute -inset-4 bg-[#d4f0e8] rounded-3xl opacity-50"></div>
+              <img src="Media/Welcome.png" alt="Yim Distribuciones"
+                class="relative z-10 w-full max-w-sm rounded-3xl shadow-lg">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         TWO BANNER CTA SECTION
+    ============================= -->
+    <section class="py-12 bg-[#f0f7f4]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Banner 1 — Licitaciones -->
+          <div class="rounded-3xl overflow-hidden relative h-80 bg-[#1a2e24] flex flex-col justify-end p-8 group">
+            <img src="Media/Sign.png" alt=""
+              class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-60 transition-opacity">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0f1f18] via-[#0f1f18]/40 to-transparent"></div>
+            <div class="relative z-10">
+              <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-2">Yim 【 Licitaciones 】</p>
+              <h3 class="text-white text-2xl font-black leading-snug mb-5">
+                Adjudicaciones directas y licitaciones a tu medida.
+              </h3>
+              <a href="servicios.html"
+                class="border border-white/60 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-white hover:text-gray-900 transition-colors inline-block">
+                Ver servicios
+              </a>
+            </div>
+          </div>
+
+          <!-- Banner 2 — CTA Green -->
+          <div class="rounded-3xl overflow-hidden relative h-80 flex flex-col justify-center p-8 group"
+            style="background-color: #33cc99;">
+            <div class="absolute inset-0 opacity-10"
+              style="background: radial-gradient(ellipse at 80% 20%, #fff 0%, transparent 60%);"></div>
+            <div class="relative z-10">
+              <h3 class="text-white text-3xl font-black leading-snug mb-3">
+                ¿Listo para mejorar tu cadena de distribución?
+              </h3>
+              <p class="text-white/80 mb-7 font-light">Estamos disponibles para atenderte en todo momento.</p>
+              <a href="contactanos.html"
+                class="bg-white text-[#1a2e24] px-7 py-3 rounded-full font-black hover:bg-gray-100 transition-colors inline-block">
+                Contáctanos Ahora
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================
+       FOOTER
+  ============================= -->
+  <footer class="bg-[#0f1f18] text-gray-400 pt-10 pb-6">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <!-- Main footer row -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-8">
+
+        <!-- Brand -->
+        <div class="flex-shrink-0">
+          <a href="index.html" class="inline-block mb-3">
+            <img src="Media/Logo.png" alt="Yim Distribuciones" class="h-9 w-auto object-contain brightness-0 invert">
+          </a>
+          <p class="text-xs text-gray-500 font-light max-w-xs leading-relaxed">
+            Empresa de capital mexicano con amplia experiencia en la distribución farmacéutica a nivel nacional.
+          </p>
+        </div>
+
+        <!-- Bottom bar: copyright + horizontal social icons -->
+        <div class="border-t border-gray-800 pt-5 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p class="text-xs text-gray-600 order-2 sm:order-1">
+            Copyright © YIM DISTRIBUCIONES S.A DE C.V 2024 | Powered by
+          </p>
+
+          <!-- Horizontal social icons -->
+          <div class="flex items-center gap-3 order-1 sm:order-2">
+            <!-- Facebook -->
+            <a href="#" aria-label="Facebook"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" aria-label="Instagram"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" aria-label="LinkedIn"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="#" aria-label="WhatsApp"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+  </footer>
+
+  <script>
+    // ===== Navbar: three-segment pill on scroll =====
+    const mainHeader = document.getElementById('main-header');
+
+    function updateNav() {
+      if (!mainHeader) return;
+      mainHeader.classList.toggle('scrolled', window.scrollY > 60);
+    }
+
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav(); // run on load in case page is already scrolled
+
+    // ===== Animated counter =====
+    function animateCounter(el) {
+      const target = parseInt(el.getAttribute('data-target'), 10);
+      const duration = 1400;
+      const frameRate = 16;
+      const totalFrames = duration / frameRate;
+      let frame = 0;
+
+      const timer = setInterval(() => {
+        frame++;
+        // easeOutQuart for a snappy feel
+        const progress = 1 - Math.pow(1 - frame / totalFrames, 4);
+        el.textContent = Math.floor(progress * target);
+
+        if (frame >= totalFrames) {
+          el.textContent = target;
+          clearInterval(timer);
+        }
+      }, frameRate);
+    }
+
+    // ===== IntersectionObserver: scroll-reveal + counter =====
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          // stagger siblings slightly
+          const siblings = entry.target.parentElement.querySelectorAll('.med-reveal, .med-reveal-right');
+          let delay = 0;
+          siblings.forEach((el, idx) => {
+            if (el === entry.target) delay = idx * 100;
+          });
+          setTimeout(() => entry.target.classList.add('visible'), delay);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.med-reveal, .med-reveal-right').forEach(el => revealObserver.observe(el));
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.counter-value').forEach(el => counterObserver.observe(el));
+  </script>
+</body>
+
+</html>
