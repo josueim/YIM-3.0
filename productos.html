@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos — Yim Distribuciones</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#33cc99',
+            'primary-dark': '#29a67d',
+            'dark-bg': '#1a2e24',
+            'darker-bg': '#0f1f18',
+          },
+          fontFamily: { sans: ['Lato', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      font-family: 'Lato', sans-serif;
+    }
+
+    .nav-link {
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #33cc99;
+    }
+
+    .nav-active {
+      color: #33cc99;
+      font-weight: 700;
+    }
+
+    #mobile-menu {
+      display: none;
+    }
+
+    #mobile-menu.open {
+      display: block;
+    }
+
+    #nav-bar {
+      transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    #nav-seg-logo,
+    #nav-seg-links,
+    #nav-seg-cta {
+      transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        border-radius 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+        padding 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #main-header.scrolled #nav-bar {
+      background: transparent !important;
+      border-bottom-color: transparent !important;
+      box-shadow: none !important;
+    }
+
+    #main-header.scrolled #nav-seg-logo {
+      background: white;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 10px 20px !important;
+    }
+
+    #main-header.scrolled #nav-seg-links {
+      background: white;
+      border-radius: 9999px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 10px 28px !important;
+    }
+
+    #main-header.scrolled #nav-seg-cta {
+      padding: 6px 0 !important;
+    }
+
+    /* Table styles */
+    .product-table th {
+      font-weight: 700;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6b7280;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+      background: #f9fafb;
+    }
+
+    .product-table td {
+      padding: 0.75rem 1rem;
+      font-size: 0.875rem;
+      border-bottom: 1px solid #f3f4f6;
+      vertical-align: top;
+    }
+
+    .product-table tr:hover td {
+      background: #f5fdf9;
+    }
+
+    .product-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Filter controls */
+    .filter-input {
+      border: 1px solid #e5e7eb;
+      border-radius: 0.5rem;
+      padding: 0.6rem 1rem;
+      font-size: 0.875rem;
+      color: #111827;
+      background: white;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      width: 100%;
+    }
+
+    .filter-input:focus {
+      border-color: #33cc99;
+      box-shadow: 0 0 0 3px rgba(51, 204, 153, 0.15);
+    }
+
+    .filter-select {
+      border: 1px solid #e5e7eb;
+      border-radius: 0.5rem;
+      padding: 0.6rem 2.5rem 0.6rem 1rem;
+      font-size: 0.875rem;
+      color: #111827;
+      background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 0.75rem center;
+      -webkit-appearance: none;
+      appearance: none;
+      outline: none;
+      cursor: pointer;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      width: 100%;
+    }
+
+    .filter-select:focus {
+      border-color: #33cc99;
+      box-shadow: 0 0 0 3px rgba(51, 204, 153, 0.15);
+    }
+
+    /* Pagination */
+    .page-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2rem;
+      height: 2rem;
+      padding: 0 0.5rem;
+      border-radius: 0.375rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #374151;
+      border: 1px solid #e5e7eb;
+      background: white;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .page-btn:hover:not(:disabled) {
+      border-color: #33cc99;
+      color: #33cc99;
+    }
+
+    .page-btn.active {
+      background: #33cc99;
+      border-color: #33cc99;
+      color: white;
+    }
+
+    .page-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    /* Category badge */
+    .cat-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+
+    .cat-badge.medicamento {
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .cat-badge.material {
+      background: #f0fdf4;
+      color: #15803d;
+    }
+
+    .cat-badge.equipo {
+      background: #fff7ed;
+      color: #c2410c;
+    }
+
+    /* Empty state */
+    #empty-state {
+      display: none;
+    }
+
+    /* Loading state */
+    #loading-state {
+      display: flex;
+    }
+
+    /* Search highlight */
+    mark {
+      background: rgba(51, 204, 153, 0.25);
+      color: inherit;
+      border-radius: 2px;
+      padding: 0 1px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+  <!-- ============================
+       NAVIGATION
+  ============================= -->
+  <header id="main-header" class="sticky top-0 z-50">
+    <div id="nav-bar" class="bg-white border-b border-gray-100 shadow-sm">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-4">
+
+        <div id="nav-seg-logo" class="flex items-center py-4">
+          <a href="index.html" class="flex items-center">
+            <img src="Media/Logo.png" alt="Yim Distribuciones" class="h-6 w-auto object-contain">
+          </a>
+        </div>
+
+        <div id="nav-seg-links" class="hidden md:flex items-center py-4">
+          <nav class="flex items-center gap-8">
+            <a href="index.html" class="text-gray-700 nav-link font-semibold text-sm">Inicio</a>
+            <a href="servicios.html" class="text-gray-700 nav-link font-semibold text-sm">Servicios</a>
+            <a href="productos.html" class="text-gray-700 nav-link nav-active font-semibold text-sm">Productos</a>
+            <a href="nosotros.html" class="text-gray-700 nav-link font-semibold text-sm">Nosotros</a>
+          </nav>
+        </div>
+
+        <div id="nav-seg-cta" class="flex items-center gap-3 py-4">
+          <a href="contactanos.html"
+            class="bg-[#33cc99] text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-[#29a67d] transition-colors">Contáctanos</a>
+          <button id="hamburger-btn" class="md:hidden text-gray-700"
+            onclick="document.getElementById('mobile-menu').classList.toggle('open')">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 px-6 py-4">
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Inicio</a>
+        <a href="servicios.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Servicios</a>
+        <a href="productos.html" class="text-[#33cc99] font-bold text-sm">Productos</a>
+        <a href="nosotros.html" class="text-gray-700 font-semibold text-sm hover:text-[#33cc99]">Nosotros</a>
+        <a href="contactanos.html" class="text-[#33cc99] font-bold text-sm">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================
+         PAGE HERO
+    ============================= -->
+    <section class="bg-[#1a2e24] py-20 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-3xl">
+          <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-4">Yim Distribuciones</p>
+          <h1 class="font-black leading-[1.05] text-white mb-6" style="font-size: clamp(3rem, 6vw, 5rem);">
+            Nuestros<br>Productos.
+          </h1>
+          <p class="text-gray-400 text-lg font-light leading-relaxed max-w-xl">
+            Catálogo completo de medicamentos, material de curación y equipo médico distribuido a nivel nacional.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         CATALOG SECTION
+    ============================= -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Filter bar -->
+        <div class="reveal mb-8">
+          <div class="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm">
+            <div class="flex flex-col md:flex-row gap-4">
+
+              <!-- Search -->
+              <div class="flex-1 relative">
+                <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" fill="none"
+                  stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <input id="search-input" type="text" placeholder="Buscar producto o descripción..."
+                  class="filter-input pl-9" oninput="onFilterChange()">
+              </div>
+
+              <!-- Category filter -->
+              <div class="md:w-52">
+                <select id="cat-filter" class="filter-select" onchange="onFilterChange()">
+                  <option value="">Todas las categorías</option>
+                  <option value="Medicamento">Medicamento</option>
+                  <option value="Material de curación">Material de curación</option>
+                  <option value="Equipo médico">Equipo médico</option>
+                </select>
+              </div>
+
+              <!-- Brand filter -->
+              <div class="md:w-44">
+                <select id="brand-filter" class="filter-select" onchange="onFilterChange()">
+                  <option value="">Todas las marcas</option>
+                  <option value="PiSA">PiSA</option>
+                  <option value="DENTILAB">DENTILAB</option>
+                  <option value="CARE MEDICAL">CARE MEDICAL</option>
+                  <option value="APEX">APEX</option>
+                </select>
+              </div>
+
+              <!-- Clear button -->
+              <div class="md:w-auto">
+                <button onclick="clearFilters()"
+                  class="filter-input md:w-auto px-5 text-gray-500 hover:text-[#33cc99] hover:border-[#33cc99] transition-colors text-center whitespace-nowrap">
+                  Limpiar filtros
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Results header -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 reveal">
+          <p id="results-count" class="text-sm text-gray-500 font-medium"></p>
+          <div id="pagination-top" class="flex items-center gap-1"></div>
+        </div>
+
+        <!-- Table card -->
+        <div class="reveal bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden">
+
+          <!-- Loading state -->
+          <div id="loading-state" class="flex flex-col items-center justify-center py-24 text-gray-400">
+            <svg class="w-8 h-8 animate-spin text-[#33cc99] mb-4" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor"
+                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z">
+              </path>
+            </svg>
+            <p class="text-sm font-medium">Cargando catálogo...</p>
+          </div>
+
+          <!-- Empty state -->
+          <div id="empty-state" class="flex flex-col items-center justify-center py-24 text-gray-400">
+            <svg class="w-12 h-12 mb-4 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <p class="text-base font-semibold text-gray-600 mb-1">Sin resultados</p>
+            <p class="text-sm">Intenta con otros términos o filtros.</p>
+          </div>
+
+          <!-- Table -->
+          <div id="table-wrapper" style="display:none; overflow-x:auto;">
+            <table class="product-table w-full">
+              <thead>
+                <tr>
+                  <th class="w-8 text-center">#</th>
+                  <th style="min-width:220px;">Producto</th>
+                  <th style="min-width:300px;">Descripción</th>
+                  <th>Categoría</th>
+                  <th>Marca</th>
+                </tr>
+              </thead>
+              <tbody id="table-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Pagination bottom -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mt-6">
+          <p id="page-info" class="text-sm text-gray-400"></p>
+          <div id="pagination-bottom" class="flex items-center gap-1"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         BOTTOM CTA
+    ============================= -->
+    <section class="py-20 bg-[#f5fdf9] border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <p class="text-[#33cc99] text-xs font-black tracking-widest uppercase mb-4">¿No encuentras lo que buscas?</p>
+        <h2 class="font-black text-gray-900 mb-4" style="font-size: clamp(2rem, 4vw, 3.5rem);">Contáctanos hoy.</h2>
+        <p class="text-gray-500 text-lg font-light mb-8 max-w-xl mx-auto">
+          Nuestro equipo puede orientarte sobre disponibilidad, precios y opciones de distribución.
+        </p>
+        <a href="contactanos.html"
+          class="inline-block bg-[#1a2e24] text-white px-8 py-4 rounded-full font-bold text-sm hover:bg-[#33cc99] transition-colors">
+          Envíanos un mensaje →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================
+       FOOTER
+  ============================= -->
+  <footer class="bg-[#0f1f18] text-gray-400 pt-10 pb-6">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-8 mb-8">
+        <div class="flex-shrink-0">
+          <a href="index.html" class="inline-block mb-3">
+            <img src="Media/Logo.png" alt="Yim Distribuciones" class="h-9 w-auto object-contain brightness-0 invert">
+          </a>
+          <p class="text-xs text-gray-500 font-light max-w-xs leading-relaxed">
+            Empresa de capital mexicano con amplia experiencia en la distribución farmacéutica a nivel nacional.
+          </p>
+        </div>
+        <div class="border-t border-gray-800 pt-5 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p class="text-xs text-gray-600 order-2 sm:order-1">Copyright © YIM DISTRIBUCIONES S.A DE C.V 2026</p>
+          <div class="flex items-center gap-3 order-1 sm:order-2">
+            <a href="#" aria-label="Facebook"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="WhatsApp"
+              class="w-8 h-8 bg-[#1a2e24] rounded-full flex items-center justify-center text-gray-400 hover:bg-[#33cc99] hover:text-white transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="productos-data.js"></script>
+  <script>
+    // Data loaded from productos-data.js (defined above)
+    const mainHeader = document.getElementById('main-header');
+    function updateNav() {
+      if (!mainHeader) return;
+      mainHeader.classList.toggle('scrolled', window.scrollY > 60);
+    }
+    window.addEventListener('scroll', updateNav, { passive: true });
+    updateNav();
+
+    // ── Scroll reveal ─────────────────────────────────────────────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // ── Catalog logic ─────────────────────────────────────────────────────────
+    const PAGE_SIZE = 25;
+
+    let allProducts = [];
+    let filtered = [];
+    let currentPage = 1;
+
+    // Category badge class mapping
+    function catBadgeClass(cat) {
+      if (cat === 'Medicamento') return 'medicamento';
+      if (cat === 'Material de curación') return 'material';
+      return 'equipo';
+    }
+
+    // Escape HTML for safe insertion
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Highlight search term in text
+    function highlight(text, term) {
+      if (!term) return esc(text);
+      const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${escaped})`, 'gi');
+      return esc(text).replace(regex, '<mark>$1</mark>');
+    }
+
+    // Render table rows for current page
+    function renderTable() {
+      const tbody = document.getElementById('table-body');
+      const tableWrapper = document.getElementById('table-wrapper');
+      const emptyState = document.getElementById('empty-state');
+      const searchTerm = document.getElementById('search-input').value.trim();
+
+      if (filtered.length === 0) {
+        tableWrapper.style.display = 'none';
+        emptyState.style.display = 'flex';
+        document.getElementById('results-count').textContent = 'Sin resultados';
+        document.getElementById('page-info').textContent = '';
+        renderPagination(0);
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      tableWrapper.style.display = 'block';
+
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const end = Math.min(start + PAGE_SIZE, filtered.length);
+      const pageItems = filtered.slice(start, end);
+
+      tbody.innerHTML = pageItems.map((p, i) => {
+        const globalIndex = start + i + 1;
+        const badgeClass = catBadgeClass(p.categoria);
+        const desc = p.descripcion
+          ? highlight(p.descripcion, searchTerm)
+          : '<span class="text-gray-300">—</span>';
+
+        return `<tr>
+          <td class="text-center text-gray-400 text-xs font-medium">${globalIndex}</td>
+          <td><span class="font-bold text-gray-900">${highlight(p.nombre, searchTerm)}</span></td>
+          <td class="text-gray-500 leading-relaxed">${desc}</td>
+          <td><span class="cat-badge ${badgeClass}">${esc(p.categoria)}</span></td>
+          <td class="text-gray-700 font-medium text-xs">${esc(p.marca)}</td>
+        </tr>`;
+      }).join('');
+
+      // Results count
+      const total = filtered.length;
+      const allCount = allProducts.length;
+      const countText = total === allCount
+        ? `${total} productos`
+        : `${total} de ${allCount} productos`;
+      document.getElementById('results-count').textContent = countText;
+
+      // Page info
+      document.getElementById('page-info').textContent =
+        `Mostrando ${start + 1}–${end} de ${total} productos`;
+
+      renderPagination(total);
+    }
+
+    // Build pagination controls (both top and bottom)
+    function renderPagination(total) {
+      const totalPages = Math.ceil(total / PAGE_SIZE);
+      const ids = ['pagination-top', 'pagination-bottom'];
+
+      ids.forEach(id => {
+        const container = document.getElementById(id);
+        if (!container) return;
+
+        if (totalPages <= 1) {
+          container.innerHTML = '';
+          return;
+        }
+
+        let html = '';
+
+        // Prev
+        html += `<button class="page-btn" onclick="goPage(${currentPage - 1})" ${currentPage === 1 ? 'disabled' : ''}>‹</button>`;
+
+        // Page numbers (smart ellipsis)
+        const pages = getPageRange(currentPage, totalPages);
+        let prev = null;
+        for (const p of pages) {
+          if (prev !== null && p - prev > 1) {
+            html += `<span class="px-1 text-gray-400 text-sm">…</span>`;
+          }
+          html += `<button class="page-btn ${p === currentPage ? 'active' : ''}" onclick="goPage(${p})">${p}</button>`;
+          prev = p;
+        }
+
+        // Next
+        html += `<button class="page-btn" onclick="goPage(${currentPage + 1})" ${currentPage === totalPages ? 'disabled' : ''}>›</button>`;
+
+        container.innerHTML = html;
+      });
+    }
+
+    // Smart page range: always show first, last, current ±2
+    function getPageRange(current, total) {
+      const set = new Set([1, total]);
+      for (let i = Math.max(1, current - 2); i <= Math.min(total, current + 2); i++) set.add(i);
+      return Array.from(set).sort((a, b) => a - b);
+    }
+
+    function goPage(page) {
+      const totalPages = Math.ceil(filtered.length / PAGE_SIZE);
+      if (page < 1 || page > totalPages) return;
+      currentPage = page;
+      renderTable();
+      // Scroll to table
+      document.querySelector('section.py-16').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Apply filters and re-render
+    function applyFilters() {
+      const search = document.getElementById('search-input').value.trim().toLowerCase();
+      const cat = document.getElementById('cat-filter').value;
+      const brand = document.getElementById('brand-filter').value;
+
+      filtered = allProducts.filter(p => {
+        const matchSearch = !search ||
+          p.nombre.toLowerCase().includes(search) ||
+          p.descripcion.toLowerCase().includes(search);
+        const matchCat = !cat || p.categoria === cat;
+        const matchBrand = !brand || p.marca === brand;
+        return matchSearch && matchCat && matchBrand;
+      });
+
+      currentPage = 1;
+      renderTable();
+    }
+
+    function onFilterChange() {
+      applyFilters();
+    }
+
+    function clearFilters() {
+      document.getElementById('search-input').value = '';
+      document.getElementById('cat-filter').value = '';
+      document.getElementById('brand-filter').value = '';
+      applyFilters();
+    }
+
+    // Init — uses PRODUCTOS_DATA from productos-data.js (no fetch needed)
+    function init() {
+      allProducts = PRODUCTOS_DATA;
+      filtered = [...allProducts];
+      document.getElementById('loading-state').style.display = 'none';
+      renderTable();
+    }
+
+    init();
+  </script>
+
+</body>
+
+</html>

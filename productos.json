@@ -1,0 +1,3590 @@
+[
+    {
+        "nombre": "OXIMETRO",
+        "descripcion": "El oxímetro de pulso de la yema del dedo es para verificar la saturación de oxígeno en la sangre (SpO2) y la frecuencia del pulso.",
+        "categoria": "Equipo médico",
+        "marca": "CARE MEDICAL"
+    },
+    {
+        "nombre": "CONCENTRADOR DE OXIGENO 5L/MIN",
+        "descripcion": "FLUJO: 1-5L/MIN | PESO LIGERO: 14KG | DISEÑO DE FÁCIL MANTENIMIENTO | COMPRESOR CONFIABLE: MISMO MODELO QUE PHILIPS EVERFLO | SISTEMA MOLECULAR MARCA ARKEMA: HECHO EN FRANCIA",
+        "categoria": "Equipo médico",
+        "marca": "APEX"
+    },
+    {
+        "nombre": "AGUJA DESECHABLE 20X32",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA DESECHABLE 20X38",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA DESECHABLE 21X32",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA DESECHABLE 25X16",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA DESECHABLE 22X32",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA DENTAL CAL. 30 G LON. 20-25 CORTA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA DENTAL CAL. 27 G LON. 25-42 LARGA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 7.5X23X4 CM C/1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 12X26X4 CM C/1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 14X33X4.5 CM C/1000 (P/GTE)",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 7.5X48X4 CM C/1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 6X18X3 CM C/1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 9X12.5X5 CM C/1000 (P/BIBERON)",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 25X38X8 CM C/250",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 32X62X12 CM C/250",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 11X18X4 CM C/1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOLSA ESTERILIZAR 18X33X6 CM C/1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CATETER CAL. 24 G LONG. 17-24 MM C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CATETER CAL. 14 G LONG. 46-52 MM C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CATETER CAL. 16 G LONG. 46-52 MM C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CATETER CAL. 18 G LONG. 28-34 MM C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CATETER CAL. 20 G LONG. 28-34 MM C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CATETER CAL. 22 G LONG. 23-27 MM C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 26 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 28 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 30 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 8 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 10 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 12 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 14 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 16 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 18 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 20 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 22 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA NELATON 40 CM 24 FR PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 3 ML CAL. 8 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 3 ML CAL. 10 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 10 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 12 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 14 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 16 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 18 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 20 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 22 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 5 ML CAL. 24 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 30 ML CAL. 14 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 30 ML CAL. 16 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 30 ML CAL. 18 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 30 ML CAL. 20 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 30 ML CAL. 22 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY 30 ML CAL. 24 FR (2VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY-OWEN 30ML CAL. 18 FR (3VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY-OWEN 30ML CAL. 20 FR (3VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY-OWEN 30ML CAL. 22FR (3VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SONDA FOLEY-OWEN 30ML CAL. 24FR (3VIAS) PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CEPILLO DENTAL ADULTO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CEPILLO DENTAL INFANTIL",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CEPILLO CITOLOGICO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CEPILLO CITOLOGICO ESTERIL",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "DISPOSITIVO INTRAUTERINO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "CONDON",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQ. P/APLIC. VOL. MED. 100 ML PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQP VEN P/BOMBAS INFUSIÓN MACRO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQP VEN P/BOMBAS INFUSIÓN MICRO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQP VOL MED P/BOMBAS INFUSIÓN MACRO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQP VOL MED P/BOMBAS INFUSIÓN MICRO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQP SOL ENTERALES P/BOMBAS INFUSIÓN",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQP VEN P/BOM INFUSIÓN P/MED FOTOSENSIBLES",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOMBA/INF VOLUMETRICA MOD: DI-2000, DI-2200, MP-1000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOMBA/INF JERINGA MOD: DS-3000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "BOMBA/INF VOLUMETRICA MOD: DI-4000",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "ESPEJO VAGINAL",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. POLIETILENO MEDIANO C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. POLIETILENO GRANDE C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE CIRUGIA DESCH. 6 1/2",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE CIRUGIA DESCH. 7",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE CIRUGIA DESCH. 7 1/2",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE CIRUGIA DESCH. 8",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE CIRUGIA DESCH. 8 1/2",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. CHICO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. MEDIANO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. GRANDE",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE P/PROTECCION ROJO 8 (M) PAR",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE P/PROTECCION ROJO 9 (G) PAR",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE P/PROTECCION ROJO 7 (CH) PAR",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. NO ESTERIL CHICO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. NO ESTERIL MEDIANO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "GUANTE EXP. NO ESTERIL GRANDE",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 10",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 12",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 11",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 20",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 15",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 21",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 22",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 23",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "HOJA P/ BISTURI NO. 24",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQUIPO PARA VENOCLISIS MICRO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "EQUIPO PARA VENOCLISIS NORMO",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 10 ML C/A 20X38 C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 20 ML C/A 20X38 PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 3 ML S/A C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 10 ML C/A 20X32 C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 20 ML C/A 20X32 PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 5 ML S/A C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 10 ML S/A C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 20 ML S/A C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1 ML C/A 27X13 TUB C/200",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 10 ML C/A 21X32 C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 5 ML C/A 21X32 C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 20 ML C/A 21X32 PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1 ML C/A 25X16 TUB C/200",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 3 ML C/A 22X32 PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1 ML C/A 27X13 INS C/200",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1 ML C/A 22X32 PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 5 ML C/A 20X38 PZA",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA .5 ML C/A 20X32 22X32 C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA .5 ML C/A 20X32 27X13 C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1 ML C/A 20X32 25X16 C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA .5 ML C/A 20X32 23X25 C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA .5 ML C/A 20X32 22X32 C/50",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 0.25 ML 20X32 Y 23X25 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 0.5ML 20X32 Y 23X25 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 0.5ML 20X32 Y 22X32 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 0.5ML 20X32 Y 27X13 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1ML 20X32 Y 22X32 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1ML 20X32 Y 23X25 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 1ML 20X32 Y 25X16 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 5ML 20X32 Y 22X32 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 5ML 20X32 Y 20X32 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "JERINGA 5ML 20X32 C/50 PZS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "TOALLA ALCOHOLADA C/100",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "RASTRILLO DESECHABLE",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "TUBO ASPIRADOR HULE LATEX 6.3 MM C/10 MTS",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA TOMA DE MUESTRA 21X38",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "AGUJA TOMA DE MUESTRA 22X38",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "ADAPTADOR P/AGUJA TOMA MUESTRA C/10",
+        "descripcion": "",
+        "categoria": "Material de curación",
+        "marca": "DENTILAB"
+    },
+    {
+        "nombre": "SOLUCIÓN HARTMANN/GL",
+        "descripcion": "COMBINACION PI C/500ML 1FCO FLX",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN HARTMANN/GL",
+        "descripcion": "COMBINACION PI C/1000ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS C/250ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS C/500ML 1FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS C/1000ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO/GLU",
+        "descripcion": "SOLUCIÓN DX-CS C/500ML 1FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO/GLU",
+        "descripcion": "SOLUCIÓN DX-CS C/1000ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN HARTMANN",
+        "descripcion": "SOLUCIÓN HT C/250ML 1FCO PLAS SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN HARTMANN",
+        "descripcion": "SOLUCIÓN HT C/500ML 1FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN HARTMANN",
+        "descripcion": "SOLUCIÓN HT C/1000ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO/GLU",
+        "descripcion": "COMBINACION RUBIN CALCAGNO 500ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS PISA P/IRRIGACIÓN C/1000ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO/GLUCOSA",
+        "descripcion": "SOLUCIÓN 1X1 C/500ML 1FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-5 C/500ML 1FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-5 C/1000ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-10 C/1000ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-10 C/500ML 1FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOACIDOS CRISTALI",
+        "descripcion": "LEVAMIN NORMO C/500ML 1FCO SI PI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOACIDOS CRISTALI",
+        "descripcion": "LEVAMIN NORMO 10% C/500ML 1FCO SI PI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOACIDOS CRISTALINOS/ELECTR",
+        "descripcion": "LEVAMIN NORMO C/ELEC C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "OLIGOMETALES ENDOVENOSOS",
+        "descripcion": "TRACEFUSIN C/20ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SULFATO DE ZINC",
+        "descripcion": "ZN-FUSIN 1MG/ML C/10ML 5FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT FRESA C/625ML 1FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT MANZANA C/625ML FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT COCO C/625ML 1FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT NARAN-MANDARI C/625ML SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METRONIDAZOL",
+        "descripcion": "OTROZOL 500 5MG/ML C/100ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMIKACINA",
+        "descripcion": "AMK 100MG/2ML C/1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMIKACINA",
+        "descripcion": "AMK 500MG/2ML C/1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLINDAMICINA",
+        "descripcion": "INDAMID 300MG/2ML C/2ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GENTAMICINA",
+        "descripcion": "IKATIN 20MG/2ML C/2ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GENTAMICINA",
+        "descripcion": "IKATIN 80MG/2ML C/2ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CIPROFLOXACINO",
+        "descripcion": "CIPROBAC 200MG/100ML C/1FCO MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFTAZIDIMA",
+        "descripcion": "IZADIMA 1G D/3ML C/1FAMP SI IV/IM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFUROXIMA",
+        "descripcion": "FUCEROX 750MG D/5ML C/1FAMP POLVO SI PI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFTRIAXONA",
+        "descripcion": "CEFAXONA 1G D/3.5ML C/1FAMP SIIM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VANCOMICINA",
+        "descripcion": "VANAURUS 500MG C/1FAMP SI PI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFOTAXIMA",
+        "descripcion": "FOTEXINA 1G D/4ML C/1FAMP SIIM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFOTAXIMA",
+        "descripcion": "FOTEXINA 500MG D/2ML C/1FAMP SIIV",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFOTAXIMA",
+        "descripcion": "FOTEXINA 1G D/4ML C/1FAMP SIIV",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACICLOVIR",
+        "descripcion": "ISAVIR 250MG C/5FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORANFENICOL",
+        "descripcion": "ABEFEN 1G D/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMPICILINA",
+        "descripcion": "MEPRIZINA 250MG D/2ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BENZATINA/BENCILPENI",
+        "descripcion": "PENDIBEN COMP 1.2MU D/5ML C/FAMP SUI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BENZATINA/BENCILPENI",
+        "descripcion": "PENDIBEN LA 1,200,000UI D/5ML C/FAMP SUI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BENCILPENICILINA SÓD",
+        "descripcion": "PISACILINA 5,000,000UI D/2ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFALOTINA",
+        "descripcion": "FALOT 1G D/5ML C/1FAMP POLVO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESTREPTOMICINA",
+        "descripcion": "SULFESTREP 1G D/2ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESTREPTOMICINA",
+        "descripcion": "BUCOMICINA 100MG C/20CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLUCONAZOL",
+        "descripcion": "FLUCOXAN 100MG C/10CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "NEOMICINA",
+        "descripcion": "NEOMIXEN 250MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIDROCORTI/CLORANFEN",
+        "descripcion": "SOLDRIN 10/25/20MG/ML C/10ML 1FCO SOOT",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA PARA IRRIGACIÓN",
+        "descripcion": "AGUA P/IRRIGA ESTERIL C/500ML 1FCO PLAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA PARA IRRIGACIÓN",
+        "descripcion": "AGUA P/IRRIGA ESTERIL C/1000ML 1FCO PLAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA PARA IRRIGACIÓN",
+        "descripcion": "AGUA P/IRRIGA DUAL ESTERIL C/500ML PLAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA PARA IRRIGACIÓN",
+        "descripcion": "AGUA P/IRRIGA DUAL ESTERIL C/1000ML PLAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOL SALINA BALANCEAD",
+        "descripcion": "SOLUCIÓN SSB C/500ML 1FCO FLX",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA PARA IRRIGACIÓN",
+        "descripcion": "AGUA P/IRRIGACIÓN ESTERIL C/3L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLICINA",
+        "descripcion": "GLISURET P/IRRI 3L BOL SOL UROL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SALINA BALANCEADA P/",
+        "descripcion": "SOLUCIÓN SSB PISA C/250ML 1FCO PLAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECTABLE 3ML C/100AMPP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECTABLE 5ML C/100AMPP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECTABLE 10ML C/100AMPP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECTABLE 3ML C/100AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECTABLE 5ML C/100AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECTABLE 10ML C/100AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BICARBONATO DE SODIO",
+        "descripcion": "BICARNAT 7.5% C/10ML 100AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE POTASIO",
+        "descripcion": "KELEFUSIN 1.49G/5ML C/5ML 100AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCONATO DE CALCIO",
+        "descripcion": "GLUCONATO CAL 10% C/10ML 100AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS 17.7% C/10ML 100AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FOSFATO DE POTASIO",
+        "descripcion": "SOLUCIÓN FP-20 10ML C/50AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BICARBONATO DE SODIO",
+        "descripcion": "BICARNAT 7.5% C/50ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SUXAMETONIO",
+        "descripcion": "UXICOLIN 40MG/2ML C/2ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BUPIVACAINA/GLUCOSA",
+        "descripcion": "BUVACAINA PESADA 15MG/3ML C/3ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHIDRATO DE BUPIV",
+        "descripcion": "BUVACAINA 5MG/ML C/10ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHIDRATO DE BUPIV",
+        "descripcion": "BUVACAINA 7.5MG/ML C/30ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHIDRATO DE BUPIV",
+        "descripcion": "BUVACAINA 150MG/30ML C/30ML 1FAMP SI PI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BUPIVACAINA/EPINEFRI",
+        "descripcion": "BUVACAIN/EPINEF 150/0.15MG 30ML FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LIDOCAINA",
+        "descripcion": "PISACAINA 1% 10MG/1ML C/50ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LIDOCAINA",
+        "descripcion": "PISACAINA 2% 20MG/1ML C/50ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LIDOCAINA",
+        "descripcion": "PISACAINA 2% C/EPINEFRINA 50ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BICAR DE SODIO/CLOR",
+        "descripcion": "BIPODIAL 1:35:83 C/851G SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOL ÁCIDA P/HEMODIÁLISIS",
+        "descripcion": "SOLUCIÓN HM PISA 1:44 C/P 3.78L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METAMIZOL",
+        "descripcion": "VT ALNEX 2.5G/5ML C/50AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOL ÁCIDA P/HEMODIÁLISIS",
+        "descripcion": "SOLUCIÓN HM PISA 1:34 C/P 208L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHIDRATO DE NALBU",
+        "descripcion": "BUFIGEN 10MG/1ML C/1ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "OXITOCINA",
+        "descripcion": "OXITOPISA 5UI C/1ML 50AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GELATINA SUCCINILADA",
+        "descripcion": "GELAFUNDIN 4 4G/100ML C/500ML FCO FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIDROXIETIL ALMIDÁN",
+        "descripcion": "HESTAR 6G/100ML C/500ML 1FCO FLX",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIDROXIETIL ALMIDÁN",
+        "descripcion": "HESTAR 10G/100ML C/500ML 1FCO FLX",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-5 C/50ML MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-5 C/100ML MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS C/50ML MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS C/100ML MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DOPAMINA",
+        "descripcion": "INOTROPISA 200MG/5ML C/5ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HEPARINA",
+        "descripcion": "INHEPAR 1000UI/ML C/10ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLONIDINA",
+        "descripcion": "EPICLODINA 0.15MG/ML C/1ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HEPARINA",
+        "descripcion": "INHEPAR 5000UI/ML C/5ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HEPARINA",
+        "descripcion": "INHEPAR 5000UI/ML C/10ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/GLUCOSA",
+        "descripcion": "BEPLENOVAX C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/GLUCOSA",
+        "descripcion": "BEPLENOVAX C/1000ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOFILINA",
+        "descripcion": "AMOFILIN 250MG/10ML C/10ML 50AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOFILINA",
+        "descripcion": "AMOFILIN 250MG/10ML C/10ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORFENAMINA COMPUES",
+        "descripcion": "AGRIFEN TABLETAS C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ERITROPOYETINA HUMAN",
+        "descripcion": "EXETIN-A 4000UI D/1ML C/6FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIERRO DEXTRAN",
+        "descripcion": "FERROIN 100MG/2ML C/3AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ERITROPOYETINA HUMAN",
+        "descripcion": "EXETIN-A 2000UI D/1ML C/6FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FENITOINA SODICA",
+        "descripcion": "FENATEN 250MG/5ML C/5ML 1AMP SI PI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CROMO",
+        "descripcion": "CROMIFUSIN 4McG/ML C/10ML 5FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE POTASIO",
+        "descripcion": "KELEFUSIN 1.49G/5ML C/50ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS-C17.7% C/50ML SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "OLIGOMETALES ENDOVENOSOS",
+        "descripcion": "TRACEFUSIN 50ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METOCLOPRAMIDA",
+        "descripcion": "PRAMOTIL 10MG/2ML C/6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FUROSEMIDA",
+        "descripcion": "HENEXAL 20MG/2ML C/2ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "NOREPINEFRINA",
+        "descripcion": "PRIDAM 4MG/4ML C/4ML 10AMP SIIV",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIDROXIDO DE MAGNESI",
+        "descripcion": "AGRULAX 15G C/5SOBRES",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK 0-100 BURETA 100ML EQ VENOCL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK 0-150 BURETA 150ML EQ VENOCL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK NB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK MICROGOTERO EQ VENOCLISIS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK 0-100 NB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK QUIRURGICO NB EQ VENOCLISIS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK QUIRURGICO EQ VENOCLISIS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK CON AGUJA EQ VENOCLISIS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK S/AGUJA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HEMOTEK",
+        "descripcion": "HEMOTEK C/FILTRO S/AGUJA EQ VENOCLISIS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BOLSA EVA",
+        "descripcion": "PISA BOLSA EVA 3000ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BOLSA EVA",
+        "descripcion": "PISA SM BOLSA EVA 500ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 7.5X5CM 12C T20X12 EST C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "C P/VIENTRE",
+        "descripcion": "COMPRESA VIEN PREL 45X70CM T20X24 E C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 7.5X5CM 12CR T20X12 EST C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "C P/VIENTRE",
+        "descripcion": "COMPRESA VIENTRE 45X70CM T28X24 EST C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "C P/VIENTRE",
+        "descripcion": "COMPRESA VIEN PREL 45X70CM T28X24 E C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPON/GASA 10X10CM 12CR T20X12 EST C/10",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 10X10CM T20X12 EST C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "GASA RAD 10X10CM 32C T28X24 EST C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 10X10CM 12C RT28X24 E C/10",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 10X10CM 12C T28X24 E C/10",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 10X10CM 32C T28X24 EST C/1",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 10X10CM 12C T28X24 E C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESP D/GASA",
+        "descripcion": "ESPONJA GASA 10X10CM 12C R T28X24 E C/5",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ROLLO DE GASA",
+        "descripcion": "ROLLO GASA 91.4X0.45M T20X12 N/EST C/1",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VENDA ENYESADA",
+        "descripcion": "VENDA ENYESADA 10CMX2.75M C/12",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VENDA ENYESADA",
+        "descripcion": "VENDA ENYESADA 15CMX2.75M C/12",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "ENTEROBAG B BOLSA 500ML P/BOMBA D/INF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "ENTEROBAG B BOLSA 1000ML P/BOMBA INF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "ENTEROBAG B BOLSA 1500ML P/BOMBA INF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BOLSA RECOLECTORA",
+        "descripcion": "UREOSAC BOLSA P/RECOLECCION ORINA 2L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BOLSA RECOLECTORA",
+        "descripcion": "UREOTEK RECOLECION DE ORINA C/2L BOLSA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ENEBAG",
+        "descripcion": "ENEBAG BOLSA P/ENEMAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BOLSA RECOLECTORA",
+        "descripcion": "UREOPLAST RECOLECION DE ORINA C/2L BOLSA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IRRIGATEK",
+        "descripcion": "IRRIGATEK 2 VIA P/BOLSA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HEMOLINE",
+        "descripcion": "HEMOLINE MOD UNIV C/PROT TRAN",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HOMEPUMP",
+        "descripcion": "INFUSOR 60ML 2ML/H HOMEPUMP C",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HOMEPUMP",
+        "descripcion": "INFUSOR 125ML 5ML/H HOMEPUMP C",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "EXSEPT",
+        "descripcion": "EXSEPT 100% C/500ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "EXSEPT",
+        "descripcion": "EXSEPT 10% SPRAY SOL ANTISEP 200ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "EXSEPT",
+        "descripcion": "EXSEPT 50% SPRAY SOL ANTISEP 200ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "EXSEPT",
+        "descripcion": "EXSEPT 50% SOL ANTISEP 500ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CIPROFLOXACINO",
+        "descripcion": "CIPROBAC 400MG/200ML C/200ML SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK QUIRURGICO CON CLAVE",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "QUIRODREN",
+        "descripcion": "QUIRODREN 1/8IN 3MM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "QUIRODREN",
+        "descripcion": "QUIRODREN 1/4IN 6MM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOACIDOS",
+        "descripcion": "LEVAMIN 80CR C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK LIBRE DE PVC",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOACIDOS ESCEN Y NO ESCEN",
+        "descripcion": "LEVAMIN PAD 10% C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK PARA BOMBA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK ENTERAL PARA BOMBA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOL CS MINIVAL 100ML SI C/ADAP VIAL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-50 PISA C/50ML MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUA INYECTABLE",
+        "descripcion": "AGUA INYECECTABLE C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT PIÑA C/625ML 1FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IMIPENEM/CILASTATINA",
+        "descripcion": "ARZOMEBA 500/500MG C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "INSULINA HUMANA ACCI",
+        "descripcion": "INSULEX N 100UI/ML C/10ML 1FCO SUI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "INSULINA HUMANA ACCI",
+        "descripcion": "INSULEX R 100UI/ML C/10ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "INSULINA HUMANA BIFA",
+        "descripcion": "INSULEX 70/30 100UI/ML C/10ML 1FAMP SUI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AGUJA",
+        "descripcion": "AGUJA PORT-A-SITE 20GX25MM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLEBOTEK",
+        "descripcion": "FLEBOTEK OPACO PARA BOMBA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ONDANSETRON",
+        "descripcion": "ANTIVON 8MG/4ML C/4ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOFLOXACINO",
+        "descripcion": "FLUONING 500MG/100ML C/100ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOFLOXACINO",
+        "descripcion": "FLUONING 500MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOFLOXACINO",
+        "descripcion": "FLUONING 750MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOFLOXACINO",
+        "descripcion": "FLUONING 750MG/150ML C/150ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GIRATEK LLAVETRESV",
+        "descripcion": "GIRATEK LLAVE DE 3VIAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GIRATEK LLAVETRESV",
+        "descripcion": "GIRATEK C/EXTENSION 80CM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GIRATEK LLAVETRESV",
+        "descripcion": "GIRATEK C/EXTENSION 50CM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORFENAMINA COMPUES",
+        "descripcion": "AGRIFEN PARCHES 187.5/62.5MG C/5SOBRE",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BROMURO DE VECURONIO",
+        "descripcion": "NODESCRON 4MG D/1ML C/50FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DICLOFENACO",
+        "descripcion": "DICLOPISA 75MG/3ML C/3ML 2AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PISATEK",
+        "descripcion": "PISATEK DP MODELO ATTACO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ORLISTAT",
+        "descripcion": "LINDEZA 120MG C/21CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMOXICILINA/ACIDO CL",
+        "descripcion": "AMOXICLAV 500/125MG C/15TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT LIMA/LIMON C/625ML 1FCO SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MANITOL",
+        "descripcion": "OSMOROL 20 20G/100ML C/250ML FLX SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PANTOPRAZOL",
+        "descripcion": "SUPACID 40MG C/1FAMP C/DIL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFEPIMA",
+        "descripcion": "IMATION 500MG D/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFEPIMA",
+        "descripcion": "IMATION 1G D/10ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MEROPENEM",
+        "descripcion": "PISAPEM 1G D/20ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CIPROFLOXACINO",
+        "descripcion": "CIPROBAC 500MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORURO DE SODIO",
+        "descripcion": "SOLUCIÓN CS 0.9% P/IRRIG 3000ML BOLSA SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ROPIVACAINA",
+        "descripcion": "ROPICONEST 2MG/ML C/20ML 5AMPP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ROPIVACAINA",
+        "descripcion": "ROPICONEST 7.5MG/ML C/20ML 5AMPP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TAPON GIRATEK",
+        "descripcion": "TAPON GIRATEK P/SITIO DE INYECCIÓN",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORFENAMINA COMPUES",
+        "descripcion": "AGRIFEN PARCHES 187.5/62.5MG ADU 5SOBRE",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACIDO ASCORBICO",
+        "descripcion": "INFALET 1G/10ML C/10ML 6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MULTIVITAMINAS",
+        "descripcion": "VITAFUSIN ADU D/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MULTIVITAMINAS",
+        "descripcion": "VITAFUSIN-PED C/1FAMP D/5ML SI PED",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DEXAMETAS",
+        "descripcion": "COMBESTERAL C/6AMP Y 3JGA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEXMEDETOMIDINA",
+        "descripcion": "KRUNAMINA 200McG/2ML C/5FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT FRESA/KIWI C/625ML 1FCO SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFALEXINA",
+        "descripcion": "NAXIFELAR 250MG/5ML C/100ML 1FCO SUOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IMIPENEM/CILASTATINA",
+        "descripcion": "ARZOMEBA 500/500MG C/1FAMP SI KIT",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ONDANSETRON",
+        "descripcion": "ANTIVON 4MG/2ML C/2ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LIDOCAINA",
+        "descripcion": "PISACAINA SPRAY 10G/100ML 115ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VASOPRESINA",
+        "descripcion": "ARTERINA 20UI/ML C/1ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "EFEDRINA",
+        "descripcion": "TENDRIN 50MG/2ML C/2ML 10AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GLUCOSA",
+        "descripcion": "SOLUCIÓN DX-50 C/500ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ENOXAPARINA SÓDICA",
+        "descripcion": "BOLENTAX 80MG/0.8ML C/2JGA SISC",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT PED UVA C/500ML FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT PED FRESA 500ML FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT UVA C/625ML 1FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "A.V. FISTULA BIOSA",
+        "descripcion": "FISTULA AV BIOSAFE HD 16G",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VEINCAT",
+        "descripcion": "VEINCAT 14G CATETER PERIFERICO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VEINCAT",
+        "descripcion": "VEINCAT 16G CATETER PERIFERICO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VEINCAT",
+        "descripcion": "VEINCAT 18G CATETER PERIFERICO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VEINCAT",
+        "descripcion": "VEINCAT 20G CATETER PERIFERICO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VEINCAT",
+        "descripcion": "VEINCAT 22G CATETER PERIFERICO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VEINCAT",
+        "descripcion": "VEINCAT 24G CATETER PERIFERICO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ENOXAPARINA SÓDICA",
+        "descripcion": "BOLENTAX 20MG/0.2ML C/2JGA SISC",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ENOXAPARINA SÓDICA",
+        "descripcion": "BOLENTAX 40MG/0.4ML C/2JGA SISC",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ENOXAPARINA SÓDICA",
+        "descripcion": "BOLENTAX 60MG/0.6ML C/2JGA SISC",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PANTOPRAZOL",
+        "descripcion": "SUPACID OT 20MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PANTOPRAZOL",
+        "descripcion": "SUPACID OT 20MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DEXAMETAS",
+        "descripcion": "COMBESTERAL C/2AMP Y 1JGA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOXIFLOXACINO",
+        "descripcion": "PIXIRIV 400MG C/5TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOXIFLOXACINO",
+        "descripcion": "PIXIRIV 400MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MATERIAL DE CURACIÓN",
+        "descripcion": "GUANTE EXPL LATEX N/EST GDE C/100",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLURAL",
+        "descripcion": "AM SOLURAL PED UVA C/300ML 1FCO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLURAL",
+        "descripcion": "AM SOLURAL PED MANZANA C/300ML 1FCO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLURAL",
+        "descripcion": "AM SOLURAL PED FRESA C/300ML 1FCO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DICLOFENACO",
+        "descripcion": "DICLOFENACO 75MG/3ML C/2AMP SI GENEPISA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METFORMINA",
+        "descripcion": "METFORMINA 850MG C/30TAB GENEPISA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PARACETAMOL",
+        "descripcion": "SALPIFAR 1G/100ML C/100ML 4FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOMETASONA",
+        "descripcion": "ALEGORIA 0.05G/100ML C/18ML 140DOS SUNA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PINZA DP",
+        "descripcion": "PINZA DP AZUL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BUDESONIDA",
+        "descripcion": "LIBONIDE 0.250MG/2ML C/5FAMP 5JGA SUNEB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BUDESONIDA",
+        "descripcion": "LIBONIDE 0.500MG/2ML C/5FAMP 5JGA SUNEB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLAVE",
+        "descripcion": "MICROCLAVE CLEAR C/EXT 13CM MICRO 2VIAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT MARACUYA 625ML 1FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "INSULINA GLARGINA",
+        "descripcion": "GALACTUS 100UI/ML C/10ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLUOXETINA",
+        "descripcion": "PISAURIT 20MG C/28CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOXIFLOXACINO",
+        "descripcion": "PIXIRIV 160MG/100ML C/250ML 1FCO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PALONOSETRON",
+        "descripcion": "VINALTRO 0.075MG/1.5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "EPINEFRINA",
+        "descripcion": "PINADRINA 1MG/ML C/1ML 50AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MATERIAL DE CURACIÓN",
+        "descripcion": "SET ESPICAT BASICO 17G",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MATERIAL DE CURACIÓN",
+        "descripcion": "SET ESPICAT BASICO 18G",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BROMURO DE IPRATROPIO",
+        "descripcion": "PLAUTIS 25MG/100ML C/20ML 1FAMP SNEB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IPRATROPIO/SALBUTAMO",
+        "descripcion": "VINZA 0.5MG/2.5MG C/2.5ML 10AMP SNEB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLAVE",
+        "descripcion": "MICROCLAVE CLEAR C/EXT MICRO 25CM 2VIA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLAVE",
+        "descripcion": "MICROCLAVE CLEAR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLAVE",
+        "descripcion": "MICROCLAVE CLEAR C/EXT 56CM 2 VIAS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PARACETAMOL",
+        "descripcion": "SALPIFAR 1G/100ML C/100ML 1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PARACETAMOL",
+        "descripcion": "SALPIFAR 500MG/50ML C/50ML 4FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACIDO MICOFENOLICO",
+        "descripcion": "CELPROT 500MG C/50TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CARIMPA",
+        "descripcion": "CARIMPA 2.5MG C/2TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MIDAZOLAM",
+        "descripcion": "RELACUM 5MG/5ML C/5AMP SI NVO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MIDAZOLAM",
+        "descripcion": "RELACUM 15MG/3ML C/5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METAMIZOL",
+        "descripcion": "ALNEX 1G/2ML C/2ML 3AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEXAMETASONA",
+        "descripcion": "DECOREX 8MG/2ML C/2ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOMATROPINA",
+        "descripcion": "XERENDIP 4UI D/1ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ADENOSINA",
+        "descripcion": "PISDENO 6MG/2ML C/2ML 6FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT MORA AZUL C/625ML 1FCO SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CIPROFLOXACINO",
+        "descripcion": "CIPROFLOXACINO 200MG/100ML C/100ML SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFOTAXIMA",
+        "descripcion": "CEFOTAXIMA 1G D/4ML C/1FAMP SIIV",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IMIPENEM/CILASTATINA",
+        "descripcion": "IMIPENEM/CILASTATIN 500/500MG C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MEROPENEM",
+        "descripcion": "MEROPENEM 1G C/FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METILPREDNISOLONA",
+        "descripcion": "METILPREDNISOLONA 500MG 50FAMP C/DIL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACIDO ZOLEDRONICO",
+        "descripcion": "CENOZOIC 4MG/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FITOMENADIONA",
+        "descripcion": "UNOKAVI 10MG/1ML C/1ML 5AMP EMINY",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FITOMENADIONA",
+        "descripcion": "UNOKAVI 2MG/0.2ML C/0.2ML 5AMP EMINY",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PIPERACILINA/TAZOBAC",
+        "descripcion": "PIPTABAC 4G/0.5G C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACIDO FOLINICO",
+        "descripcion": "INNEFOL 50MG/4ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "INSULINA GLARGINA",
+        "descripcion": "GALACTUS 100UI/ML C/3ML 1CART",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "INSULINA GLARGINA",
+        "descripcion": "GALACTUS 100UI/ML C/3ML 5CART",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METOCLOPRAMIDA",
+        "descripcion": "METOCLOPRAMIDA 10MG/2ML C/6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIDROCORTISONA",
+        "descripcion": "HIDROCORTISONA 100MG C/50FAMP C/DIL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIERRO DEXTRAN",
+        "descripcion": "HIERRO DEXTRAN 100MG/2ML C/2ML 3AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ERGOMETRINA",
+        "descripcion": "ERGOMETRINA 0.2MG/ML C/1ML 50AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFALOTINA",
+        "descripcion": "CEFALOTINA 1G D/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMINOACIDOS/GLICERIN",
+        "descripcion": "LEVAMIN-GLE 3% C/1000ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-WIPES 2% C/10TOALLA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-DERM 2% C/40ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-GUM 0.12% C/250ML VASO DOSIF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-GUM 0.12% C/35ML SPRAY",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "SHAMPOO CABELLO/CUERPO C/250ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-CLEAN 0.12% C/30ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-CLEAN 0.12% C/60ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-RUB 0.5% C/500ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-LAST 2% C/950ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT JAMAICA C/625ML 1FCO SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LETROZOL",
+        "descripcion": "GESAMAF 2.5MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PAROXETINA",
+        "descripcion": "SM PAROXETINA 20MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT PED FRESA C/500ML NVO ENVASE",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT PED UVA C/500ML NVO ENVASE",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT PED MANZANA 500ML NVO ENVASE",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "RETINOL/ACIDO ASCORBICO/ERGOCALCIFEROL",
+        "descripcion": "PISAVIT-RDX C/3ML 1AMP SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "RETINOL/ACIDO ASCORBICO/ERGOCALCIFEROL",
+        "descripcion": "PISAVIT-RDX C/3ML 5AMP SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HEPARINA",
+        "descripcion": "HEPARINA 5000UI/ML C/5ML 50FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN P/DIÁLISIS PERITONEAL",
+        "descripcion": "SOLUCIÓN DP BAJA MAGN 1.5% C/2L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN P/DIÁLISIS PERITONEAL",
+        "descripcion": "SOLUCIÓN DP 2.5% MODIF MG Y LACT 2L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIERRO SACARATO",
+        "descripcion": "GLIRRON 100MG/5ML C/5ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BESILATO DE CISATRAC",
+        "descripcion": "BENSITRAK 2MG/ML C/5ML 1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ONDANSETRON",
+        "descripcion": "ANTIVON 8MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMIODARONA",
+        "descripcion": "CIRTRENT 150MG/3ML C/3ML 6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOLUCIÓN DIÁLISIS",
+        "descripcion": "SOLUCIÓN DP BAJA MAGN 4.25% C/2L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HALOPERIDOL",
+        "descripcion": "HALOPERIDOL 5MG/ML C/1ML 6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DOBUTAMINA",
+        "descripcion": "DOBUTAMINA 250MG/20ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "NIMODIPINO",
+        "descripcion": "NIMODIPINO 10MG/50ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLONIXINATO DE LISIN",
+        "descripcion": "CLONIXINATO LISINA 100MG/2ML C/5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DIGOXINA",
+        "descripcion": "DIGOXINA 500McG/2ML C/6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMFOTERICINA B",
+        "descripcion": "AMFOTERICINA B 50MG C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLUCONAZOL",
+        "descripcion": "FLUCONAZOL 2MG/ML C/50ML FCO MINIOVAL SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PARACETAMOL",
+        "descripcion": "SALPIFAR 500MG/50ML C/50ML 1FCO SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CINITAPRIDA",
+        "descripcion": "SM CINITAPRIDA 1MG C/25COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-RUB 0.5% C/60ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/LIDOCAINA",
+        "descripcion": "VOTRIPAX B+L C/5AMP + 5AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFTRIAXONA",
+        "descripcion": "SM CEFTRIAXONA 1G D/10ML C/1FAMP SIIV",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFTRIAXONA",
+        "descripcion": "SM CEFTRIAXONA 1G D/3.5ML C/1FAMP SIIM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFTRIAXONA",
+        "descripcion": "SM CEFTRIAXONA 500MG D/2ML C/1FAMP SIIM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LOSARTAN",
+        "descripcion": "SM LOSARTAN 50MG C/30COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMOXICILINA/ACIDO CL",
+        "descripcion": "SM AMOXICILINA/CLAV 875/125MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMOXICILINA/ACIDO CL",
+        "descripcion": "SM AMOXICILINA/CLAV 500/125MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFALEXINA",
+        "descripcion": "SM CEFALEXINA 500MG C/20CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ESCITALOPRAM",
+        "descripcion": "SM ESCITALOPRAM 10MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TELMISARTAN",
+        "descripcion": "SM TELMISARTAN 80MG C/28TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MONTELUKAST",
+        "descripcion": "SM MONTELUKAST 5MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CIPROFLOXACINO",
+        "descripcion": "SM CIPROFLOXACINO 500MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PREGABALINA",
+        "descripcion": "SM PREGABALINA 75MG C/28CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PANTOPRAZOL",
+        "descripcion": "SM PANTOPRAZOL 40MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMOXICILINA",
+        "descripcion": "SM AMOXICILINA 500MG C/12CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ROSUVASTATINA",
+        "descripcion": "SM ROSUVASTATINA 10MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMPICILINA",
+        "descripcion": "SM AMPICILINA 500MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLOPIDOGREL",
+        "descripcion": "SM CLOPIDOGREL 75MG C/28TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PREGABALINA",
+        "descripcion": "SM PREGABALINA 150MG C/28CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MONTELUKAST",
+        "descripcion": "SM MONTELUKAST 10MG C/20COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ROSUVASTATINA",
+        "descripcion": "SM ROSUVASTATINA 20MG C/15TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TELMISARTAN",
+        "descripcion": "SM TELMISARTAN 80MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLUCONAZOL",
+        "descripcion": "SM FLUCONAZOL 150MG C/1CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VENLAFAXINA",
+        "descripcion": "SM VENLAFAXINA 75MG C/20CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOXIFLOXACINO",
+        "descripcion": "SM MOXIFLOXACINO 400MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FLUOXETINA",
+        "descripcion": "SM FLUOXETINA 20MG C/14CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACIDO ACETILSALICILI",
+        "descripcion": "SM ACIDO ACETILSAL 300MG C/20TAB EF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVETIRACETAM",
+        "descripcion": "SM LEVETIRACETAM 500MG C/60TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TELMISARTAN",
+        "descripcion": "SM TELMISARTAN 40MG C/28TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACARBOSA",
+        "descripcion": "SM ACARBOSA 50MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ACICLOVIR",
+        "descripcion": "SM ACICLOVIR 400MG C/35TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMIKACINA",
+        "descripcion": "SM AMIKACINA 500MG/2ML C/1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMLODIPINO",
+        "descripcion": "SM AMLODIPINO 5MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFOTAXIMA",
+        "descripcion": "SM CEFOTAXIMA 1G D/4ML C/1FAMP SIIV",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLARITROMICINA",
+        "descripcion": "SM CLARITROMICINA 500MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLINDAMICINA",
+        "descripcion": "SM CLINDAMICINA 300MG C/16CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEFLAZACORT",
+        "descripcion": "SM DEFLAZACORT 6MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEXAMETASONA",
+        "descripcion": "SM DEXAMETASONA 8MG/2ML C/1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DICLOFENACO",
+        "descripcion": "SM DICLOFENACO 75MG/3ML C/2AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DULOXETINA",
+        "descripcion": "SM DULOXETINA 30MG C/7CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIERRO DEXTRAN",
+        "descripcion": "SM HIERRO DEXTRAN 100MG/2ML C/3AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "KETOROLACO TROMETAMI",
+        "descripcion": "SM KETOROLACO 10MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "KETOROLACO TROMETAMI",
+        "descripcion": "SM KETOROLACO 30MG C/6TAB SUBL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOFLOXACINO",
+        "descripcion": "SM LEVOFLOXACINO 500MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOFLOXACINO",
+        "descripcion": "SM LEVOFLOXACINO 750MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOTIROXINA SODICA",
+        "descripcion": "SM LEVOTIROXINA 100McG C/100TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METAMIZOL",
+        "descripcion": "SM METAMIZOL SOD 1G/2ML C/2ML 3AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METFORMINA",
+        "descripcion": "SM METFORMINA 850MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PRAVASTATINA",
+        "descripcion": "SM PRAVASTATINA 10MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "RISPERIDONA",
+        "descripcion": "SM RISPERIDONA 2MG C/40TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SERTRALINA",
+        "descripcion": "SM SERTRALINA 50MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TAMSULOSINA",
+        "descripcion": "SM TAMSULOSINA 0.4MG C/20CAP LP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VALPROATO DE MAGNESI",
+        "descripcion": "SM VALPROATO DE MAGNESIO 200MG C/40TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DOBUTAMINA",
+        "descripcion": "DOBUJECT 250MG/5ML C/5ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "AMOXICILINA/ACIDO CL",
+        "descripcion": "AMOXICLAV BID 875/125MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "HIDROXIZINA",
+        "descripcion": "SM HIDROXIZINA 10MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOCETIRIZINA",
+        "descripcion": "SM LEVOCETIRIZINA 5MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-CLEAN 0.12% C/30ML SPRAY",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOMATROPINA",
+        "descripcion": "XERENDIP 16UI D/1ML C/CART LIOF SI NVAIM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SOL ÁCIDA P/HEMODIÁLISIS",
+        "descripcion": "SOLUCIÓN HM PISA 1:44 C/P 208L",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "KETOROLACO TROMETAMI",
+        "descripcion": "KETOROLACO 30MG/ML C/3AMPP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEXAMETASONA",
+        "descripcion": "DECOREX 4MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEXAMETASONA",
+        "descripcion": "DECOREX 6MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-LAST 2% DESECHABLE C/750ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORHEXIDINA",
+        "descripcion": "CLORHEXI-RUB 0.5% DESECHABLE C/750ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "OMEPRAZOL",
+        "descripcion": "PENTREN 40MG C/1FAMP C/DIL",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "OMEPRAZOL",
+        "descripcion": "OMEPRAZOL 40MG D/10ML C/FAMP SI GENEPISA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PREDNISONA",
+        "descripcion": "SM PREDNISONA 5MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TELMISARTAN/HIDROCLO",
+        "descripcion": "SM TELMISARTAN/HCTZ 80/12.5MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TELMISARTAN/HIDROCLO",
+        "descripcion": "SM TELMISARTAN/HCTZ 80/12.5MG C/28TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DICLOFENA",
+        "descripcion": "VOTRIPAX L 1MG C/6AMP Y 3JGA SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DICLOFENA",
+        "descripcion": "VOTRIPAX L 5MG C/2AMP Y 1JGA SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DICLOFENA",
+        "descripcion": "VOTRIPAX L 5MG C/6AMP Y 3JGA SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PROBIOTICOS/PREBIOTICOS",
+        "descripcion": "PISALAK 6BILLONES UFC C/10ML 7FCO",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DIOSMINA/HESPERIDINA",
+        "descripcion": "SM DIOSMINA/HESPERIDI 450/50MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GABAPENTINA",
+        "descripcion": "SM GABAPENTINA 300MG C/15CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "GABAPENTINA",
+        "descripcion": "SM GABAPENTINA 300MG C/30CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IRBESARTAN",
+        "descripcion": "SM IRBESARTAN 150MG C/28TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MEMANTINA",
+        "descripcion": "SM MEMANTINA 10MG C/14TAB REC",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PARACETAMOL",
+        "descripcion": "SM PARACETAMOL 500MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PARACETAMOL",
+        "descripcion": "SM PARACETAMOL 500MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TRAMADOL/PARACETA",
+        "descripcion": "SM TRAMADOL/PARACETAM 37.5/325MG C/20TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DICLOFENA",
+        "descripcion": "SM COMPLEJO B/DICLO/LIDO 5MG C/6AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "IPRATROPIO/SALBUTAMO",
+        "descripcion": "SM IPRATR/SALBU 0.5/2.5MG C/2.5ML 10AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLINDAMICINA",
+        "descripcion": "SM CLINDAMICINA 300MG/2ML C/1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEXAMETASONA/NEOMICINA",
+        "descripcion": "SM DEXAMET/NEOM 1/3.5MG/ML C/10ML SOOF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "TOBRAMICINA/DEXAMETA",
+        "descripcion": "SM TOBRAMI/DEXAM 3MG/1MG/ML C/5ML SUOF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "NAFAZOLINA",
+        "descripcion": "SM NAFAZOLINA 1MG/1ML C/15ML SOOF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DIFENIDOL",
+        "descripcion": "SM DIFENIDOL 40MG/2ML C/2AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FENITOINA SODICA",
+        "descripcion": "SM FENITOINA 250MG/5ML C/1AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORANFENICOL",
+        "descripcion": "SM CLORANFENICOL 5MG C/15ML SOOF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METOCLOPRAMIDA",
+        "descripcion": "SM METOCLOPRAMIDA 10MG/2ML C/6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LINCOMICINA",
+        "descripcion": "SM LINCOMICINA 600MG/2ML C/6AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLONIXINATO DE LISIN",
+        "descripcion": "SM CLONIX LISINA 100MG/2ML C/2ML 5AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VITAMINAS A Y D",
+        "descripcion": "SM VITAMINA A/D 6000/400UI 3ML 5AMP SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOMETASONA",
+        "descripcion": "SM MOMETASONA 0.05G/100ML C/18ML SUNA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "MOMETASONA",
+        "descripcion": "SM MOMETASONA 0.05G/100ML C/10ML SUNA",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFALOTINA",
+        "descripcion": "SM CEFALOTINA 1G D/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFTAZIDIMA",
+        "descripcion": "SM CEFTAZIDIMA 1G D/3ML C/1FAMP SI IV/IM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CEFUROXIMA",
+        "descripcion": "SM CEFUROXIMA 750MG D/5ML C/1FAMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PIOGLITAZONA",
+        "descripcion": "SM PIOGLITAZONA 15MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DEFLAZACORT",
+        "descripcion": "SM DEFLAZACORT 30MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DICLOFENA",
+        "descripcion": "SM COMPLEJO B/DICLOF 0.25MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/DICLOFENA",
+        "descripcion": "SM COMPLEJO B/DICLOF 1MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CALCIO",
+        "descripcion": "SM CALCIO 500MG C/12COM EF",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PIOGLITAZONA",
+        "descripcion": "SM PIOGLITAZONA 30MG C/7TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ORLISTAT",
+        "descripcion": "SM ORLISTAT 120MG C/21CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LAMOTRIGINA",
+        "descripcion": "SM LAMOTRIGINA 100MG C/28TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FEXOFENADINA",
+        "descripcion": "SM FEXOFENADINA 180MG C/10COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FEXOFENADINA",
+        "descripcion": "SM FEXOFENADINA 120MG C/10COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEFLUNOMIDA",
+        "descripcion": "SM LEFLUNOMIDA 20MG C/30COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PRAMIPEXOL",
+        "descripcion": "SM PRAMIPEXOL 0.5MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CLORFENAMINA COMPUES",
+        "descripcion": "SM CLORFENAMINA COMP 4MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "PANTOPRAZOL",
+        "descripcion": "SM PANTOPRAZOL 20MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "LEVOCARNITINA",
+        "descripcion": "EFE-CARN 1G/5ML C/5ML 5AMP SI VP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FEXOFENADINA",
+        "descripcion": "PIRQUET 120MG C/10COM IMAG CUBOS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "FEXOFENADINA",
+        "descripcion": "PIRQUET 180MG C/10COM IMAG CUBOS",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BAFTAS",
+        "descripcion": "BAFTAS GEL GINGIVAL 0.2% C/15ML",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT HORCHATA 625ML 1FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ELECTROLITOS ORALES",
+        "descripcion": "ELECTROLIT GUAYABA C/625ML FCO PLAS SOOR",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B/LIDOCAINA",
+        "descripcion": "SM COMPLEJO B/LIDO C/5AMP+5AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "COMPLEJO B",
+        "descripcion": "SM COMPLEJO B C/5AMP + 5AMP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BETAHISTINA",
+        "descripcion": "SM BETAHISTINA 24MG C/30TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "DESLORATADINA",
+        "descripcion": "SM DESLORATADINA 5MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CIPROFIBRATO",
+        "descripcion": "SM CIPROFIBRATO 100MG C/30CAP",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ETORICOXIB",
+        "descripcion": "SM ETORICOXIB 120MG C/7COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "ETORICOXIB",
+        "descripcion": "SM ETORICOXIB 90MG C/14COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "VALACICLOVIR",
+        "descripcion": "SM VALACICLOVIR 500MG C/10COM",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "METFORMINA",
+        "descripcion": "SM METFORMINA 500MG C/60TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "SUCRALFATO",
+        "descripcion": "SM SUCRALFATO 1G C/40TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "KETOROLACO/TRAMADOL",
+        "descripcion": "SM KETOROLACO/TRAMAD 10/25MG C/3AMP SI",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "CITALOPRAM",
+        "descripcion": "SM CITALOPRAM 20MG C/14TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    },
+    {
+        "nombre": "BUTILHIOSCINA",
+        "descripcion": "SM BUTILHIOSCINA 10MG C/10TAB",
+        "categoria": "Medicamento",
+        "marca": "PiSA"
+    }
+]
