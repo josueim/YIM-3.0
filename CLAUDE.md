@@ -8,6 +8,7 @@ Before starting, provide the following:
 2. **New content or data** — Any text, brand names, colors, or section changes you want applied.
 3. **Scope** — Clarify if this is a single page or multi-page site, and which pages to build first.
 4. **Font preferences** *(optional)* — If you have a specific font in mind, name it. Otherwise, the closest visual match to the reference will be used via Google Fonts.
+5. **Mobile First** — Always design mobile first, then scale up to desktop.
 
 ---
 
